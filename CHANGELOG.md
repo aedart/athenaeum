@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [10.27.0] - 2026-12-05
+
 ### Changed
 
 * `aedart/athenaeum-testing` now depends on `aedart/athenaeum-utils`. [#280](https://github.com/aedart/athenaeum/issues/280).
@@ -2221,7 +2223,8 @@ It will high-jack the `app` binding, which will cause your application to behave
 
 * Please review commits on [GitHub](https://github.com/aedart/athenaeum/commits/master)
 
-[Unreleased]: https://github.com/aedart/athenaeum/compare/10.26.0...HEAD
+[Unreleased]: https://github.com/aedart/athenaeum/compare/10.27.0...HEAD
+[10.27.0]: https://github.com/aedart/athenaeum/compare/10.26.0...10.27.0
 [10.26.0]: https://github.com/aedart/athenaeum/compare/10.25.0...10.26.0
 [10.25.0]: https://github.com/aedart/athenaeum/compare/10.24.0...10.25.0
 [10.24.0]: https://github.com/aedart/athenaeum/compare/10.23.0...10.24.0
