@@ -18,9 +18,9 @@
     "require": {
         "php": "^8.4",
         "ext-json": "*",
-        "aedart/athenaeum-dto": "^10.27",
-        "aedart/athenaeum-http-clients": "^10.27",
-        "aedart/athenaeum-pagination": "^10.27"
+        "aedart/athenaeum-dto": "^10.28",
+        "aedart/athenaeum-http-clients": "^10.28",
+        "aedart/athenaeum-pagination": "^10.28"
     },
     "autoload": {
         "psr-4": {

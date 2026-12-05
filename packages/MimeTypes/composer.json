@@ -18,8 +18,8 @@
     "require": {
         "php": "^8.4",
         "ext-fileinfo": "*",
-        "aedart/athenaeum-contracts": "^10.27",
-        "aedart/athenaeum-support": "^10.27"
+        "aedart/athenaeum-contracts": "^10.28",
+        "aedart/athenaeum-support": "^10.28"
     },
     "autoload": {
         "psr-4": {
