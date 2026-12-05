@@ -7,6 +7,181 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [10.27.0] - 2026-12-05
+
+### Changed
+
+* `aedart/athenaeum-testing` now depends on `aedart/athenaeum-utils`. [#280](https://github.com/aedart/athenaeum/issues/280).
+* Updated dependencies (_service update_).
+
+### Fixed
+
+* PHP v8.6 compatibility issue using `trim()`, `ltrim()` and `rtrim()` without `$characters` parameter explicitly set (_in multiple packages_). [#280](https://github.com/aedart/athenaeum/issues/280).
+* Deprecation warning when for `is_integer()` (_function is deprecated in PHP v8.6_). [#280](https://github.com/aedart/athenaeum/issues/280).
+
+## [10.26.0] - 2026-11-16
+
+### Changed
+
+* Updated dependencies (_service update_).
+
+### Security
+
+* Added `cooldown` and `abandoned` policy settings, in root level `composer.json`.
+
+### Fixed
+
+* Code style for a few components (_due to changes in PHP CS_).
+
+## [10.25.0] - 2026-11-04
+
+### Changed
+
+* Updated dependencies (_service update_).
+
+## [10.24.0] - 2026-10-28
+
+### Changed
+
+* Updated dependencies (_service update_).
+
+### Fixed
+
+* Incorrect validation rule used for pagination query parameters. [#279](https://github.com/aedart/athenaeum/issues/279).
+
+## [10.23.0] - 2026-10-20
+
+### Changed
+
+* Updated dependencies (_service update_).
+
+## [10.22.0] - 2026-10-12
+
+### Changed
+
+* Updated dependencies (_service update_).
+
+## [10.21.0] - 2026-09-28
+
+### Changed
+
+* Updated dependencies (_service update_).
+
+## [10.20.0] - 2026-09-22
+
+### Changed
+
+* Updated dependencies (_service update_).
+
+## [10.19.0] - 2026-09-14
+
+### Changed
+
+* Updated dependencies (_service update_).
+
+## [10.18.0] - 2026-09-03
+
+### Changed
+
+* Updated dependencies (_service update_).
+
+## [10.17.0] - 2026-08-24
+
+### Changed
+
+* Updated dependencies (_service update_).
+
+## [10.16.1] - 2026-08-17
+
+### Fixed
+
+* Incorrect version constraint for `laravel/fortify` (_constraint resulted in dev version being used, instead of latest stable version_).
+
+## [10.16.0] - 2026-08-14
+
+### Changed
+
+* Updated dependencies (_service update_).
+
+## [10.15.0] - 2026-07-23
+
+### Changed
+
+* Updated dependencies (_service update_).
+
+## [10.14.0] - 2026-07-20
+
+### Changed
+
+* Updated dependencies (_service update_).
+
+## [10.13.0] - 2026-07-13
+
+### Changed
+
+* Updated dependencies (_service update_).
+* Refactored `ecs-php` to use new `ECSConfig::configure()` fluent api.
+
+### Fixed
+
+* Method `HttpClientsTestCase::query()` overrides method `LaravelTestCase::query()`, but misses parameters (_renamed `query()` to `queryBuilder()` to avoid name conflict in tests_).
+
+## [10.12.0] - 2026-07-06
+
+### Changed
+
+* Updated dependencies (_service update_).
+
+## [10.11.0] - 2026-06-30
+
+### Changed
+
+* Updated dependencies (_service update_).
+
+## [10.10.0] - 2026-06-23
+
+### Changed
+
+* Updated dependencies (_service update_).
+
+## [10.9.0] - 2026-06-08
+
+### Changed
+
+* Updated dependencies (_service update_).
+
+## [10.8.0] - 2026-05-28
+
+### Changed
+
+* Updated dependencies (_service update_).
+
+## [10.7.0] - 2026-05-26
+
+### Changed
+
+* Updated dependencies (_service update_).
+
+## [10.6.0] - 2026-05-19
+
+### Changed
+
+* Updated dependencies (_service update_).
+
+## [10.5.0] - 2026-05-06
+
+### Changed
+
+* Updated dependencies (_service update_).
+
+## [10.4.0] - 2026-04-27
+
+### Changed
+
+* Updated dependencies (_service update_).
+
+## [10.3.0] - 2026-04-17
+
 ### Added
 
 * `Resolver` util that allows resolving an audit trail record `Formatter` for a given model (_Audit package_). [#276](https://github.com/aedart/athenaeum/issues/276).
@@ -2048,7 +2223,33 @@ It will high-jack the `app` binding, which will cause your application to behave
 
 * Please review commits on [GitHub](https://github.com/aedart/athenaeum/commits/master)
 
-[Unreleased]: https://github.com/aedart/athenaeum/compare/10.2.0...HEAD
+[Unreleased]: https://github.com/aedart/athenaeum/compare/10.27.0...HEAD
+[10.27.0]: https://github.com/aedart/athenaeum/compare/10.26.0...10.27.0
+[10.26.0]: https://github.com/aedart/athenaeum/compare/10.25.0...10.26.0
+[10.25.0]: https://github.com/aedart/athenaeum/compare/10.24.0...10.25.0
+[10.24.0]: https://github.com/aedart/athenaeum/compare/10.23.0...10.24.0
+[10.23.0]: https://github.com/aedart/athenaeum/compare/10.22.0...10.23.0
+[10.22.0]: https://github.com/aedart/athenaeum/compare/10.21.0...10.22.0
+[10.21.0]: https://github.com/aedart/athenaeum/compare/10.20.0...10.21.0
+[10.20.0]: https://github.com/aedart/athenaeum/compare/10.19.0...10.20.0
+[10.19.0]: https://github.com/aedart/athenaeum/compare/10.18.0...10.19.0
+[10.18.0]: https://github.com/aedart/athenaeum/compare/10.17.0...10.18.0
+[10.17.0]: https://github.com/aedart/athenaeum/compare/10.16.1...10.17.0
+[10.16.1]: https://github.com/aedart/athenaeum/compare/10.16.0...10.16.1
+[10.16.0]: https://github.com/aedart/athenaeum/compare/10.15.0...10.16.0
+[10.15.0]: https://github.com/aedart/athenaeum/compare/10.14.0...10.15.0
+[10.14.0]: https://github.com/aedart/athenaeum/compare/10.13.0...10.14.0
+[10.13.0]: https://github.com/aedart/athenaeum/compare/10.12.0...10.13.0
+[10.12.0]: https://github.com/aedart/athenaeum/compare/10.11.0...10.12.0
+[10.11.0]: https://github.com/aedart/athenaeum/compare/10.10.0...10.11.0
+[10.10.0]: https://github.com/aedart/athenaeum/compare/10.9.0...10.10.0
+[10.9.0]: https://github.com/aedart/athenaeum/compare/10.8.0...10.9.0
+[10.8.0]: https://github.com/aedart/athenaeum/compare/10.7.0...10.8.0
+[10.7.0]: https://github.com/aedart/athenaeum/compare/10.6.0...10.7.0
+[10.6.0]: https://github.com/aedart/athenaeum/compare/10.5.0...10.6.0
+[10.5.0]: https://github.com/aedart/athenaeum/compare/10.4.0...10.5.0
+[10.4.0]: https://github.com/aedart/athenaeum/compare/10.3.0...10.4.0
+[10.3.0]: https://github.com/aedart/athenaeum/compare/10.2.0...10.3.0
 [10.2.0]: https://github.com/aedart/athenaeum/compare/10.1.0...10.2.0
 [10.1.0]: https://github.com/aedart/athenaeum/compare/10.0.0...10.1.0
 [10.0.0]: https://github.com/aedart/athenaeum/compare/9.25.1...10.0.0

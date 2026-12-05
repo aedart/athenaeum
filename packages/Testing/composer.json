@@ -16,15 +16,16 @@
     "type": "library",
     "require": {
         "php": "^8.4",
-        "aedart/athenaeum-container": "^10.3",
-        "aedart/athenaeum-contracts": "^10.3",
-        "codeception/codeception": "^5.3.5",
+        "aedart/athenaeum-container": "^10.28",
+        "aedart/athenaeum-contracts": "^10.28",
+        "aedart/athenaeum-utils": "^10.28",
+        "codeception/codeception": "^5.3.7",
         "codeception/module-asserts": "^3.3.0",
         "fakerphp/faker": "^v1.24.1",
-        "illuminate/testing": "^v13.5.0",
+        "illuminate/testing": "^v13.45.0",
         "mockery/mockery": "1.6.*",
-        "orchestra/testbench": "^v11.0.0",
-        "orchestra/testbench-dusk": "^v11.0.0"
+        "orchestra/testbench": "^v11.3.0",
+        "orchestra/testbench-dusk": "^v11.5.0"
     },
     "autoload": {
         "psr-4": {

@@ -19,11 +19,11 @@
     "type": "library",
     "require": {
         "php": "^8.4",
-        "aedart/athenaeum-container": "^10.3",
-        "aedart/athenaeum-database": "^10.3",
-        "aedart/athenaeum-streams": "^10.3",
-        "illuminate/console": "^v13.5.0",
-        "league/flysystem": "^3.33.0"
+        "aedart/athenaeum-container": "^10.28",
+        "aedart/athenaeum-database": "^10.28",
+        "aedart/athenaeum-streams": "^10.28",
+        "illuminate/console": "^v13.45.0",
+        "league/flysystem": "^3.36.0"
     },
     "require-dev": {
         "league/flysystem-adapter-test-utilities": "^3.30.1"
