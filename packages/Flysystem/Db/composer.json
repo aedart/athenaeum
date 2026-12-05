@@ -22,7 +22,7 @@
         "aedart/athenaeum-container": "^10.27",
         "aedart/athenaeum-database": "^10.27",
         "aedart/athenaeum-streams": "^10.27",
-        "illuminate/console": "^v13.42.0",
+        "illuminate/console": "^v13.45.0",
         "league/flysystem": "^3.36.0"
     },
     "require-dev": {

@@ -21,13 +21,13 @@
         "php": "^8.4",
         "aedart/athenaeum-contracts": "^10.27",
         "aedart/athenaeum-utils": "^10.27",
-        "illuminate/config": "^v13.42.0",
-        "illuminate/support": "^v13.42.0"
+        "illuminate/config": "^v13.45.0",
+        "illuminate/support": "^v13.45.0"
     },
     "require-dev": {
         "predis/predis": "^2.4.1",
-        "symfony/console": "^v8.1.11",
-        "twig/twig": "^3.30.0"
+        "symfony/console": "^v8.2.0",
+        "twig/twig": "^3.31.1"
     },
     "autoload": {
         "psr-4": {

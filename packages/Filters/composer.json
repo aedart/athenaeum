@@ -24,8 +24,8 @@
         "aedart/athenaeum-support": "^10.27",
         "aedart/athenaeum-utils": "^10.27",
         "aedart/athenaeum-validation": "^10.27",
-        "illuminate/http": "^v13.42.0",
-        "illuminate/pipeline": "^v13.42.0"
+        "illuminate/http": "^v13.45.0",
+        "illuminate/pipeline": "^v13.45.0"
     },
     "autoload": {
         "psr-4": {

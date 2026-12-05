@@ -19,7 +19,7 @@
     "require": {
         "php": "^8.4",
         "aedart/athenaeum-support": "^10.27",
-        "illuminate/events": "^v13.42.0"
+        "illuminate/events": "^v13.45.0"
     },
     "autoload": {
         "psr-4": {
