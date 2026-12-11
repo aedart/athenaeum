@@ -8,7 +8,7 @@ use Aedart\Contracts\Http\Api\Resources\Relations\Exceptions\RelationReferenceEx
  * Relation Reference
  *
  * @template M of \Illuminate\Database\Eloquent\Model
- * @template C of \Illuminate\Database\Eloquent\Collection<M>
+ * @template C of \Illuminate\Database\Eloquent\Collection<array-key, M>
  * @template R of \Illuminate\Http\Request
  *
  * @author Alin Eugen Deac <aedart@gmail.com>

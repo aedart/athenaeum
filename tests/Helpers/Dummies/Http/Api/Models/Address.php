@@ -23,7 +23,7 @@ use Illuminate\Support\Carbon;
  * @property Carbon $updated_at
  *
  * @property-read Owner|null $owner The "first" owner of this address
- * @property-read Owner[]|Collection<Owner>|null $owners Multiple owners of this address
+ * @property-read Collection<array-key, Owner>|null $owners Multiple owners of this address
  *
  * @author Alin Eugen Deac <aedart@gmail.com>
  * @package Aedart\Tests\Helpers\Dummies\Http\Api\Models

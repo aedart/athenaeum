@@ -30,14 +30,14 @@ class MultipleModelsChanged
     /**
      * The models that have changed
      *
-     * @var Collection<Model>
+     * @var Collection<array-key, Model>
      */
     public Collection $models;
 
     /**
      * Creates new "multiple models changed" event instance
      *
-     * @param  Collection<Model>|Model[]  $models The changed models
+     * @param  Collection<array-key, Model>|Model[]  $models The changed models
      * @param Model|Authenticatable|null $user The user that caused the change
      * @param string $type [optional] The event type
      * @param array|null $original [optional] Original data (attributes) before change occurred.

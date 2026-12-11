@@ -4,11 +4,18 @@ namespace Aedart\Redmine\Collections;
 
 use Aedart\Contracts\Redmine\ApiResource;
 use Illuminate\Support\Collection as BaseCollection;
+use Throwable;
 
 /**
  * Resource Collection
  *
  * Contains one or more Redmine API Resources.
+ *
+ * @template TKey of array-key
+ *
+ * @template-covariant TValue
+ *
+ * @extends \Illuminate\Support\Collection<TKey, TValue>
  *
  * @author Alin Eugen Deac <aedart@gmail.com>
  * @package Aedart\Redmine\Collections
@@ -39,9 +46,9 @@ class Collection extends BaseCollection
      * @param array $payload Decoded response payload
      * @param ApiResource $resource The type of resource new collection must consist of
      *
-     * @return Collection<ApiResource>
+     * @return Collection<array-key, ApiResource>
      *
-     * @throws \Throwable
+     * @throws Throwable
      */
     public static function fromResponsePayload(array $payload, ApiResource $resource): Collection
     {

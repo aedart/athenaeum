@@ -21,7 +21,7 @@ use Illuminate\Support\Facades\Config;
  *
  * Intended to be used by models that must keep an audit trail of their changes.
  *
- * @property-read Collection<AuditTrail> $recordedChanges Audit trail entries for this model
+ * @property-read Collection<array-key, AuditTrail> $recordedChanges Audit trail entries for this model
  *
  * @author Alin Eugen Deac <aedart@gmail.com>
  * @package Aedart\Audit\Concerns

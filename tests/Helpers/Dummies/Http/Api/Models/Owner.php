@@ -25,7 +25,7 @@ use Illuminate\Support\Carbon;
  * @property Carbon $updated_at
  *
  * @property-read Address|null $address Owner's address
- * @property-read Collection<Game>|null $games Games this owner has
+ * @property-read Collection<array-key, Game>|null $games Games this owner has
  *
  * @author Alin Eugen Deac <aedart@gmail.com>
  * @package Aedart\Tests\Helpers\Dummies\Http\Api\Models

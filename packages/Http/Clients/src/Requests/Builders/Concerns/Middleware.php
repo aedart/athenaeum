@@ -28,7 +28,7 @@ trait Middleware
     /**
      * Collection of middleware
      *
-     * @var Collection<MiddlewareInterface>|null
+     * @var Collection<array-key, MiddlewareInterface>|null
      */
     protected Collection|null $middleware = null;
 
@@ -150,7 +150,7 @@ trait Middleware
      *
      * @param MiddlewareInterface[] $middleware
      *
-     * @return Collection<MiddlewareInterface>
+     * @return Collection<array-key, MiddlewareInterface>
      */
     protected function makeMiddlewareCollation(array $middleware = []): Collection
     {

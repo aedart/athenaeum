@@ -23,8 +23,8 @@ use Illuminate\Support\Carbon;
  * @property Carbon $updated_at Date and time of when record was last updated
  * @property Carbon|null $deleted_at Evt. date and time of when record was soft-deleted
  *
- * @property-read Owner[]|Collection<Owner> $owners Category owners
- * @property-read Product[]|Collection<Product> $products Products in this category
+ * @property-read Collection<array-key, Owner> $owners Category owners
+ * @property-read Collection<array-key, Product> $products Products in this category
  *
  * @author Alin Eugen Deac <aedart@gmail.com>
  * @package Aedart\Tests\Helpers\Dummies\Database\Models

@@ -64,7 +64,7 @@ class C1_ModelObserverTest extends AuditTestCase
 
         // ---------------------------------------------------------- //
 
-        /** @var Collection<AuditTrail>|AuditTrail[] $history */
+        /** @var Collection<array-key, AuditTrail> $history */
         $history = AuditTrail::all();
 
         // ---------------------------------------------------------- //

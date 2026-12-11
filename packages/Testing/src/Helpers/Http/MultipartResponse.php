@@ -22,7 +22,7 @@ class MultipartResponse
     /**
      * Parsed content - collection of multipart content
      *
-     * @var Collection<MultipartContent>|null
+     * @var Collection<array-key, MultipartContent>|null
      */
     protected Collection|null $parts = null;
 
@@ -81,7 +81,7 @@ class MultipartResponse
     /**
      * Returns a collection of multipart content
      *
-     * @return Collection<MultipartContent>
+     * @return Collection<array-key, MultipartContent>
      */
     public function parts(): Collection
     {

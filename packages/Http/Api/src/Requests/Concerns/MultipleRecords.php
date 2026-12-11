@@ -24,7 +24,7 @@ trait MultipleRecords
     /**
      * List of requested target records
      *
-     * @var Collection<Model>
+     * @var Collection<array-key, Model>
      */
     public Collection $records;
 
@@ -84,7 +84,7 @@ trait MultipleRecords
     /**
      * Determine if user is authorised to see or process the records
      *
-     * @param Collection<Model> $records
+     * @param Collection<array-key, Model> $records
      *
      * @return bool
      */
@@ -155,7 +155,7 @@ trait MultipleRecords
      * This method is invoked immediately after {@see findRecordOrFail},
      * if a record was found.
      *
-     * @param Collection<Model> $records
+     * @param Collection<array-key, Model> $records
      *
      * @return void
      */
@@ -174,7 +174,7 @@ trait MultipleRecords
      * @param array|null $relations [optional] Evt. relations to eager-load. Defaults to {@see with()} set relations
      * @param callable|null $relationsCallback [optional] Evt. relations callback. Defaults to {@see with()} set callback
      *
-     * @return Collection<Model>
+     * @return Collection<array-key, Model>
      */
     public function findRequestedRecords(
         array $targets,

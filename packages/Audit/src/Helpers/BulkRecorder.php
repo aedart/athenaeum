@@ -78,7 +78,7 @@ class BulkRecorder
      *
      * @see dispatch
      *
-     * @param Model[]|Collection<Model> $models
+     * @param Model[]|Collection<array-key, Model> $models
      * @param string $type [optional]
      * @param string|null $message [optional]
      * @param array|null $original [optional]
@@ -116,7 +116,7 @@ class BulkRecorder
      * @see prepareModels
      * @see dispatchMultipleModelsChanged
      *
-     * @param Model[]|Collection<Model> $models
+     * @param Model[]|Collection<array-key, Model> $models
      * @param string $type [optional]
      * @param string|null $message [optional]
      * @param array|null $original [optional]
@@ -151,9 +151,9 @@ class BulkRecorder
     /**
      * Prepare models before being dispatched
      *
-     * @param Collection<Model>|Model[] $models
+     * @param Collection<array-key, Model>|Model[] $models
      *
-     * @return Collection<Model>
+     * @return Collection<array-key, Model>
      */
     public function prepareModels(array|Collection $models): Collection
     {
@@ -172,7 +172,7 @@ class BulkRecorder
      * @param class-string<Model>|Model $model Model instance or class path
      * @param string[]|int[] $identifiers Primary keys or slugs
      *
-     * @return Collection<Model> Collection of models with only identifiers (primary key) set
+     * @return Collection<array-key, Model> Collection of models with only identifiers (primary key) set
      */
     protected function findModels(string|Model $model, array $identifiers): Collection
     {

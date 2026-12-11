@@ -26,14 +26,14 @@ class PaginatedResults extends Paginator implements PaginatedResultsInterface
     /**
      * Results collection
      *
-     * @var Collection<RedmineApiResource>
+     * @var Collection<array-key, RedmineApiResource>
      */
     protected Collection $results;
 
     /**
      * PaginatedResults
      *
-     * @param Collection<RedmineApiResource> $results
+     * @param Collection<array-key, RedmineApiResource> $results
      * @param int $total [optional] Total amount of results
      * @param int $limit [optional] The results limit
      * @param int $offset [optional] Results offset
@@ -85,7 +85,7 @@ class PaginatedResults extends Paginator implements PaginatedResultsInterface
     /**
      * {@inheritDoc}
      *
-     * @return Collection<RedmineApiResource>
+     * @return Collection<array-key, RedmineApiResource>
      */
     public function results(): Enumerable
     {

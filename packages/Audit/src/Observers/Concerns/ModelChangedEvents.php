@@ -78,7 +78,7 @@ trait ModelChangedEvents
     /**
      * Dispatches multiple models changed event
      *
-     * @param  Collection<Model>|Model[]  $models The changed models
+     * @param  Collection<array-key, Model>|Model[]  $models The changed models
      * @param string $type The event type
      * @param array|null $original [optional] Original data (attributes) before change occurred.
      *                                        Default's to given model's original data, if none given.
@@ -183,7 +183,7 @@ trait ModelChangedEvents
     /**
      * Creates a new "multiple models changed" event
      *
-     * @param  Collection<Model>|Model[]  $models  The changed models
+     * @param  Collection<array-key, Model>|Model[]  $models  The changed models
      * @param  string  $type  [optional] The event type
      * @param  array|null  $original  [optional] Original data (attributes) before change occurred.
      *                                        Default's to given model's original data, if none given.

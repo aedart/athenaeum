@@ -22,7 +22,7 @@ use Illuminate\Support\Carbon;
  * @property Carbon $created_at
  * @property Carbon $updated_at
  *
- * @property-read Role[]|Collection<Role>|null $roles User's roles
+ * @property-read Collection<array-key, Role>|null $roles User's roles
  *
  * @author Alin Eugen Deac <aedart@gmail.com>
  * @package Aedart\Tests\Helpers\Dummies\Http\Api\Models

@@ -47,7 +47,7 @@ class C0_MultipleModelsChangedRecordingTest extends AuditTestCase
 
         // ---------------------------------------------------------- //
 
-        /** @var Collection<AuditTrail>|AuditTrail[] $history */
+        /** @var Collection<array-key, AuditTrail> $history */
         $history = AuditTrail::all();
 
         // ---------------------------------------------------------- //

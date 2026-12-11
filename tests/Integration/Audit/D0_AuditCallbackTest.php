@@ -124,7 +124,7 @@ class D0_AuditCallbackTest extends AuditTestCase
 
         // -------------------------------------------------------- //
 
-        /** @var Collection<AuditTrail> $history */
+        /** @var Collection<array-key, AuditTrail> $history */
         $history = $category->recordedChanges()->get();
 
         ConsoleDebugger::output($history->toArray());

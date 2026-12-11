@@ -19,12 +19,12 @@ trait RecordExistence
      * Verifies that all requested records are found or fails
      *
      * @param string[]|int[] $requested List of unique identifiers
-     * @param Collection<Model> $found Collection of found records
+     * @param Collection<array-key, Model> $found Collection of found records
      * @param string $matchKey Key to match from found records (model key)
      * @param string $targetsKey [optional] Property in requested payload that contain
      *                           "targets" (unique identifiers) to match
      *
-     * @return Collection<Model>
+     * @return Collection<array-key, Model>
      *
      * @throws ValidationException
      */

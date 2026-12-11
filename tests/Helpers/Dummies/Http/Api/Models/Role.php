@@ -19,7 +19,7 @@ use Illuminate\Support\Carbon;
  * @property Carbon $created_at
  * @property Carbon $updated_at
  *
- * @property-read User[]|Collection<User>|null $users Users that have this role
+ * @property-read Collection<array-key, User>|null $users Users that have this role
  *
  * @author Alin Eugen Deac <aedart@gmail.com>
  * @package Aedart\Tests\Helpers\Dummies\Http\Api\Models

@@ -51,7 +51,7 @@ class RecordExistenceConcernTest extends ApiResourceRequestsTestCase
     #[Test]
     public function returnsCollectionWhenAllRecordsFound(): void
     {
-        /** @var Collection<Game> $found */
+        /** @var Collection<array-key, Game> $found */
         $found = Game::factory()
             ->count(5)
             ->create();
@@ -76,7 +76,7 @@ class RecordExistenceConcernTest extends ApiResourceRequestsTestCase
     #[Test]
     public function returnAllFoundWhenNothingRequested(): void
     {
-        /** @var Collection<Game> $found */
+        /** @var Collection<array-key, Game> $found */
         $found = Game::factory()
             ->count(5)
             ->create();
@@ -99,7 +99,7 @@ class RecordExistenceConcernTest extends ApiResourceRequestsTestCase
     #[Test]
     public function failsWhenNotAllRecordsFound(): void
     {
-        /** @var Collection<Game> $found */
+        /** @var Collection<array-key, Game> $found */
         $found = Game::factory()
             ->count(5)
             ->create();

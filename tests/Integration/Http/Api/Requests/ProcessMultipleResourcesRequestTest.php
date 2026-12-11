@@ -50,7 +50,7 @@ class ProcessMultipleResourcesRequestTest extends ApiResourceRequestsTestCase
     #[Test]
     public function canProcessMultipleResources(): void
     {
-        /** @var Collection<Game> $targets */
+        /** @var Collection<array-key, Game> $targets */
         $targets = Game::factory()
             ->count(10)
             ->create();
@@ -121,7 +121,7 @@ class ProcessMultipleResourcesRequestTest extends ApiResourceRequestsTestCase
     #[Test]
     public function failsWhenTooManyTargetsRequested(): void
     {
-        /** @var Collection<Game> $targets */
+        /** @var Collection<array-key, Game> $targets */
         $targets = Game::factory()
             ->count(15)
             ->create();
@@ -159,7 +159,7 @@ class ProcessMultipleResourcesRequestTest extends ApiResourceRequestsTestCase
     #[Test]
     public function failsWhenNotAllTargetsFound(): void
     {
-        /** @var Collection<Game> $targets */
+        /** @var Collection<array-key, Game> $targets */
         $targets = Game::factory()
             ->count(5)
             ->create();
