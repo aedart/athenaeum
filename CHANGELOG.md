@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+* Updated dependencies (_service update_).
+
+### Fixed
+
+* Unable to update dependencies due to outdated "predis" version constraint (_added predis `^3.8` as supported version. The 2.x series are still supported for this major version_). [#284](https://github.com/aedart/athenaeum/issues/284).
+
 ## [10.27.0] - 2026-12-05
 
 ### Changed
