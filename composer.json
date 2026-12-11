@@ -59,7 +59,7 @@
         "orchestra/testbench": "^v11.3.0",
         "orchestra/testbench-dusk": "^v11.5.0",
         "phpstan/phpstan": "^2.3.7",
-        "predis/predis": "^2.4.1",
+        "predis/predis": "^2.4.1 || ^3.8",
         "roave/security-advisories": "dev-master",
         "symfony/psr-http-message-bridge": "^v8.2.0",
         "symfony/var-dumper": "^v8.2.0",
