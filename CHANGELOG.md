@@ -7,9 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased](https://github.com/aedart/athenaeum/compare/10.27.0...HEAD)
 
+## [10.28.0](https://github.com/aedart/athenaeum/compare/10.27.0...10.28.0) - 2026-12-12
+
 ### Changed
 
 * Updated dependencies (_service update_).
+* Formatting of heading links in `CHANGELOG.md`.
 
 ### Fixed
 
