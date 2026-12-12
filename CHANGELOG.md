@@ -5,7 +5,7 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [Unreleased](https://github.com/aedart/athenaeum/compare/10.27.0...HEAD)
 
 ### Changed
 
@@ -18,7 +18,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 * Missing `TKey` template for `Collection` PHPDoc annotation throughout entire codebase. [#286](https://github.com/aedart/athenaeum/issues/286).
 * Incorrect PHPDoc for `\Aedart\Http\Api\Resources\Relations\BaseRelationReference`. [#286](https://github.com/aedart/athenaeum/issues/286).
 
-## [10.27.0] - 2026-12-05
+## [10.27.0](https://github.com/aedart/athenaeum/compare/10.26.0...10.27.0) - 2026-12-05
 
 ### Changed
 
@@ -30,7 +30,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 * PHP v8.6 compatibility issue using `trim()`, `ltrim()` and `rtrim()` without `$characters` parameter explicitly set (_in multiple packages_). [#280](https://github.com/aedart/athenaeum/issues/280).
 * Deprecation warning when for `is_integer()` (_function is deprecated in PHP v8.6_). [#280](https://github.com/aedart/athenaeum/issues/280).
 
-## [10.26.0] - 2026-11-16
+## [10.26.0](https://github.com/aedart/athenaeum/compare/10.25.0...10.26.0) - 2026-11-16
 
 ### Changed
 
@@ -44,13 +44,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 * Code style for a few components (_due to changes in PHP CS_).
 
-## [10.25.0] - 2026-11-04
+## [10.25.0](https://github.com/aedart/athenaeum/compare/10.24.0...10.25.0) - 2026-11-04
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [10.24.0] - 2026-10-28
+## [10.24.0](https://github.com/aedart/athenaeum/compare/10.23.0...10.24.0) - 2026-10-28
 
 ### Changed
 
@@ -60,73 +60,73 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 * Incorrect validation rule used for pagination query parameters. [#279](https://github.com/aedart/athenaeum/issues/279).
 
-## [10.23.0] - 2026-10-20
+## [10.23.0](https://github.com/aedart/athenaeum/compare/10.22.0...10.23.0) - 2026-10-20
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [10.22.0] - 2026-10-12
+## [10.22.0](https://github.com/aedart/athenaeum/compare/10.21.0...10.22.0) - 2026-10-12
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [10.21.0] - 2026-09-28
+## [10.21.0](https://github.com/aedart/athenaeum/compare/10.20.0...10.21.0) - 2026-09-28
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [10.20.0] - 2026-09-22
+## [10.20.0](https://github.com/aedart/athenaeum/compare/10.19.0...10.20.0) - 2026-09-22
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [10.19.0] - 2026-09-14
+## [10.19.0](https://github.com/aedart/athenaeum/compare/10.18.0...10.19.0) - 2026-09-14
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [10.18.0] - 2026-09-03
+## [10.18.0](https://github.com/aedart/athenaeum/compare/10.17.0...10.18.0) - 2026-09-03
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [10.17.0] - 2026-08-24
+## [10.17.0](https://github.com/aedart/athenaeum/compare/10.16.1...10.17.0) - 2026-08-24
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [10.16.1] - 2026-08-17
+## [10.16.1](https://github.com/aedart/athenaeum/compare/10.16.0...10.16.1) - 2026-08-17
 
 ### Fixed
 
 * Incorrect version constraint for `laravel/fortify` (_constraint resulted in dev version being used, instead of latest stable version_).
 
-## [10.16.0] - 2026-08-14
+## [10.16.0](https://github.com/aedart/athenaeum/compare/10.15.0...10.16.0) - 2026-08-14
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [10.15.0] - 2026-07-23
+## [10.15.0](https://github.com/aedart/athenaeum/compare/10.14.0...10.15.0) - 2026-07-23
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [10.14.0] - 2026-07-20
+## [10.14.0](https://github.com/aedart/athenaeum/compare/10.13.0...10.14.0) - 2026-07-20
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [10.13.0] - 2026-07-13
+## [10.13.0](https://github.com/aedart/athenaeum/compare/10.12.0...10.13.0) - 2026-07-13
 
 ### Changed
 
@@ -137,61 +137,61 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 * Method `HttpClientsTestCase::query()` overrides method `LaravelTestCase::query()`, but misses parameters (_renamed `query()` to `queryBuilder()` to avoid name conflict in tests_).
 
-## [10.12.0] - 2026-07-06
+## [10.12.0](https://github.com/aedart/athenaeum/compare/10.11.0...10.12.0) - 2026-07-06
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [10.11.0] - 2026-06-30
+## [10.11.0](https://github.com/aedart/athenaeum/compare/10.10.0...10.11.0) - 2026-06-30
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [10.10.0] - 2026-06-23
+## [10.10.0](https://github.com/aedart/athenaeum/compare/10.9.0...10.10.0) - 2026-06-23
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [10.9.0] - 2026-06-08
+## [10.9.0](https://github.com/aedart/athenaeum/compare/10.8.0...10.9.0) - 2026-06-08
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [10.8.0] - 2026-05-28
+## [10.8.0](https://github.com/aedart/athenaeum/compare/10.7.0...10.8.0) - 2026-05-28
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [10.7.0] - 2026-05-26
+## [10.7.0](https://github.com/aedart/athenaeum/compare/10.6.0...10.7.0) - 2026-05-26
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [10.6.0] - 2026-05-19
+## [10.6.0](https://github.com/aedart/athenaeum/compare/10.5.0...10.6.0) - 2026-05-19
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [10.5.0] - 2026-05-06
+## [10.5.0](https://github.com/aedart/athenaeum/compare/10.4.0...10.5.0) - 2026-05-06
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [10.4.0] - 2026-04-27
+## [10.4.0](https://github.com/aedart/athenaeum/compare/10.3.0...10.4.0) - 2026-04-27
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [10.3.0] - 2026-04-17
+## [10.3.0](https://github.com/aedart/athenaeum/compare/10.2.0...10.3.0) - 2026-04-17
 
 ### Added
 
@@ -203,7 +203,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 * `AuditTrailServiceProvider` now binds the `LegacyRecordFormatter` as the default formatter, which is returned by `Resolver::makeDefaultFormatter`(_Audit package_). [#276](https://github.com/aedart/athenaeum/issues/276), [#245](https://github.com/aedart/athenaeum/issues/245).
 * Updated dependencies (_service update_).
 
-## [10.2.0] - 2026-04-13
+## [10.2.0](https://github.com/aedart/athenaeum/compare/10.1.0...10.2.0) - 2026-04-13
 
 ### Changed
 
@@ -214,7 +214,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 * Unable to use Psr `Response` in `RemovesResponsePayload` Http Middleware (_Http Api package_). [#274](https://github.com/aedart/athenaeum/issues/274).
 
-## [10.1.0] - 2026-04-08
+## [10.1.0](https://github.com/aedart/athenaeum/compare/10.0.0...10.1.0) - 2026-04-08
 
 ### Changed
 
@@ -234,7 +234,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 * Documentation deploy script failure, when gh-pages not checked out locally (_does not affect any functionality of Athenaeum packages_).
 * Broken links in the documentation.
 
-## [10.0.0] - 2026-03-30
+## [10.0.0](https://github.com/aedart/athenaeum/compare/9.25.1...10.0.0) - 2026-03-30
 
 ### Added
 
@@ -368,19 +368,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 * `\Aedart\Tests\TestCases\Properties\PropertiesTestCase` (_Properties package_).
 * `\Aedart\Testing\Laravel\ApplicationInitiator::getEnvironmentSetUp`, replaced by `defineEnvironment` (_Testing package_).
 
-## [9.25.1] - 2026-03-05
+## [9.25.1](https://github.com/aedart/athenaeum/compare/9.25.0...9.25.1) - 2026-03-05
 
 ### Fixed
 
 * `BelongsToFilter` does not assert value before applying query (_Filters package_). [#261](https://github.com/aedart/athenaeum/issues/261).
 
-## [9.25.0] - 2026-02-27
+## [9.25.0](https://github.com/aedart/athenaeum/compare/9.24.0...9.25.0) - 2026-02-27
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [9.24.0] - 2026-02-21
+## [9.24.0](https://github.com/aedart/athenaeum/compare/9.23.0...9.24.0) - 2026-02-21
 
 ### Changed
 
@@ -390,85 +390,85 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 * String datetime not handled correctly in `EventData::performedAt()` (_Audit Trail package_). [#246](https://github.com/aedart/athenaeum/issues/246).
 
-## [9.23.0] - 2026-02-07
+## [9.23.0](https://github.com/aedart/athenaeum/compare/9.22.0...9.23.0) - 2026-02-07
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [9.22.0] - 2026-01-27
+## [9.22.0](https://github.com/aedart/athenaeum/compare/9.21.0...9.22.0) - 2026-01-27
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [9.21.0] - 2026-01-18
+## [9.21.0](https://github.com/aedart/athenaeum/compare/9.20.0...9.21.0) - 2026-01-18
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [9.20.0] - 2026-01-05
+## [9.20.0](https://github.com/aedart/athenaeum/compare/9.19.0...9.20.0) - 2026-01-05
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [9.19.0] - 2025-12-16
+## [9.19.0](https://github.com/aedart/athenaeum/compare/9.18.0...9.19.0) - 2025-12-16
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [9.18.0] - 2025-12-04
+## [9.18.0](https://github.com/aedart/athenaeum/compare/9.17.0...9.18.0) - 2025-12-04
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [9.17.0] - 2025-11-24
+## [9.17.0](https://github.com/aedart/athenaeum/compare/9.16.0...9.17.0) - 2025-11-24
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [9.16.0] - 2025-11-06
+## [9.16.0](https://github.com/aedart/athenaeum/compare/9.15.0...9.16.0) - 2025-11-06
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [9.15.0] - 2025-10-24
+## [9.15.0](https://github.com/aedart/athenaeum/compare/9.14.0...9.15.0) - 2025-10-24
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [9.14.0] - 2025-10-14
+## [9.14.0](https://github.com/aedart/athenaeum/compare/9.13.0...9.14.0) - 2025-10-14
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [9.13.0] - 2025-10-02
+## [9.13.0](https://github.com/aedart/athenaeum/compare/9.12.0...9.13.0) - 2025-10-02
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [9.12.0] - 2025-09-17
+## [9.12.0](https://github.com/aedart/athenaeum/compare/9.11.0...9.12.0) - 2025-09-17
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [9.11.0] - 2025-09-05
+## [9.11.0](https://github.com/aedart/athenaeum/compare/9.10.0...9.11.0) - 2025-09-05
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [9.10.0] - 2025-08-25
+## [9.10.0](https://github.com/aedart/athenaeum/compare/9.9.0...9.10.0) - 2025-08-25
 
 ### Changed
 
@@ -476,39 +476,39 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
-* Unstable development version of `symfony/var-dumper` required as dev-dependency, in root `composer.json`. 
+* Unstable development version of `symfony/var-dumper` required as dev-dependency, in root `composer.json`.
 
-## [9.9.0] - 2025-07-21
-
-### Changed
-
-* Updated dependencies (_service update_).
-
-## [9.8.0] - 2025-06-27
+## [9.9.0](https://github.com/aedart/athenaeum/compare/9.8.0...9.9.0) - 2025-07-21
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [9.7.0] - 2025-06-10
+## [9.8.0](https://github.com/aedart/athenaeum/compare/9.7.0...9.8.0) - 2025-06-27
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [9.6.0] - 2025-05-26
+## [9.7.0](https://github.com/aedart/athenaeum/compare/9.6.0...9.7.0) - 2025-06-10
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [9.5.0] - 2025-05-12
+## [9.6.0](https://github.com/aedart/athenaeum/compare/9.5.0...9.6.0) - 2025-05-26
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [9.4.0] - 2025-04-24
+## [9.5.0](https://github.com/aedart/athenaeum/compare/9.4.0...9.5.0) - 2025-05-12
+
+### Changed
+
+* Updated dependencies (_service update_).
+
+## [9.4.0](https://github.com/aedart/athenaeum/compare/9.3.0...9.4.0) - 2025-04-24
 
 ### Added
 
@@ -517,7 +517,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
-* Updated dependencies (_service update_). 
+* Updated dependencies (_service update_).
 
 ### Fixed
 
@@ -528,13 +528,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 * `\Aedart\Tests\Integration\Circuits\Stores\CacheStoreTest` - test is no longer needed.
 
-## [9.3.0] - 2025-03-31
+## [9.3.0](https://github.com/aedart/athenaeum/compare/9.2.0...9.3.0) - 2025-03-31
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [9.2.0] - 2025-03-17
+## [9.2.0](https://github.com/aedart/athenaeum/compare/9.1.0...9.2.0) - 2025-03-17
 
 ### Changed
 
@@ -542,12 +542,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
-* Unable to unset properties `$stream`, `$meta`, `$isReadable` and `$isWritable`, in `\Aedart\Streams\Stream::detach()`, due to possible hooks in a subclass (_phpstan error for PHP `v8.4`_). [#226](https://github.com/aedart/athenaeum/issues/226). 
-* Unable to unset property `$originalStream`, in `\Aedart\Streams\Transactions\Drivers\BaseTransactionDriver::close()`, due to possible hooks in a subclass (_phpstan error for PHP `v8.4`_). [#226](https://github.com/aedart/athenaeum/issues/226). 
-* Unable to unset property `$name`, in `\Aedart\Tests\Helpers\Dummies\Properties\Accessibility\Person::unsetName()`, due to possible hooks in a subclass (_phpstan error for PHP `v8.4`_). [#226](https://github.com/aedart/athenaeum/issues/226). 
-* Unable to unset property `$name`, in `\Aedart\Tests\Unit\Properties\OverloadTest::canUnsetProperty()`, due to possible hooks in a subclass (_phpstan error for PHP `v8.4`_). [#226](https://github.com/aedart/athenaeum/issues/226). 
+* Unable to unset properties `$stream`, `$meta`, `$isReadable` and `$isWritable`, in `\Aedart\Streams\Stream::detach()`, due to possible hooks in a subclass (_phpstan error for PHP `v8.4`_). [#226](https://github.com/aedart/athenaeum/issues/226).
+* Unable to unset property `$originalStream`, in `\Aedart\Streams\Transactions\Drivers\BaseTransactionDriver::close()`, due to possible hooks in a subclass (_phpstan error for PHP `v8.4`_). [#226](https://github.com/aedart/athenaeum/issues/226).
+* Unable to unset property `$name`, in `\Aedart\Tests\Helpers\Dummies\Properties\Accessibility\Person::unsetName()`, due to possible hooks in a subclass (_phpstan error for PHP `v8.4`_). [#226](https://github.com/aedart/athenaeum/issues/226).
+* Unable to unset property `$name`, in `\Aedart\Tests\Unit\Properties\OverloadTest::canUnsetProperty()`, due to possible hooks in a subclass (_phpstan error for PHP `v8.4`_). [#226](https://github.com/aedart/athenaeum/issues/226).
 
-## [9.1.0] - 2025-03-06
+## [9.1.0](https://github.com/aedart/athenaeum/compare/9.0.0...9.1.0) - 2025-03-06
 
 ### Changed
 
@@ -557,7 +557,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 * Incorrect assertion of log file location in `G0_ExceptionHandlingTest::assertLogFileContainers()`.
 
-## [9.0.0] - 2025-03-04
+## [9.0.0](https://github.com/aedart/athenaeum/compare/8.22.0...9.0.0) - 2025-03-04
 
 ### Added
 
@@ -620,7 +620,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 * `properties.php` (_aware-of generator configuration file, in the root of Athenaeum_). Will be removed it the next major version.
 * `resources/athenaeum` templates (_for aware-of components_), in `Support` package. These will be removed it the next major version.
 
-## [8.22.0] - 2025-03-03
+## [8.22.0](https://github.com/aedart/athenaeum/compare/8.21.0...8.22.0) - 2025-03-03
 
 ### Added
 
@@ -646,7 +646,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 * Fix "SQLite3::BusyException: database is locked", when running local tests against Redmine, using sqlite database adapter (_`usleeep()` timeout introduced in several tests for "live" mode!_).
 * Fix "identifier already tale" error, when attempting to create new projects during tests, in `\Aedart\Tests\TestCases\Redmine\RedmineTestCase::createProject()`.
 
-## [8.21.0] - 2025-02-17
+## [8.21.0](https://github.com/aedart/athenaeum/compare/8.20.0...8.21.0) - 2025-02-17
 
 ### Changed
 
@@ -656,44 +656,44 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 * Call to undefined method `getBasePath()`, in `\Aedart\Testing\Laravel\ApplicationInitiator` (_caused by internal changes in `\Orchestra\Testbench\Concerns\CreatesApplication`, in version `9.10.0`_).
 
-## [8.20.0] - 2025-02-12
+## [8.20.0](https://github.com/aedart/athenaeum/compare/8.19.0...8.20.0) - 2025-02-12
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [8.19.0] - 2025-02-03
+## [8.19.0](https://github.com/aedart/athenaeum/compare/8.18.0...8.19.0) - 2025-02-03
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [8.18.0] - 2025-01-01
+## [8.18.0](https://github.com/aedart/athenaeum/compare/8.17.0...8.18.0) - 2025-01-01
 
 ### Changed
 
 * Updated dependencies (_service update_).
 * License year changed to `2018-present`.
 
-## [8.17.0] - 2024-12-11
+## [8.17.0](https://github.com/aedart/athenaeum/compare/8.16.0...8.17.0) - 2024-12-11
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [8.16.0] - 2024-11-28
+## [8.16.0](https://github.com/aedart/athenaeum/compare/8.15.0...8.16.0) - 2024-11-28
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [8.15.0] - 2024-11-21
+## [8.15.0](https://github.com/aedart/athenaeum/compare/8.14.0...8.15.0) - 2024-11-21
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [8.14.0] - 2024-11-13
+## [8.14.0](https://github.com/aedart/athenaeum/compare/8.13.0...8.14.0) - 2024-11-13
 
 ### Added
 
@@ -703,7 +703,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 * Updated dependencies (_service update_).
 
-## [8.13.0] - 2024-10-29
+## [8.13.0](https://github.com/aedart/athenaeum/compare/8.12.0...8.13.0) - 2024-10-29
 
 ### Changed
 
@@ -713,13 +713,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 * `TypeError` thrown in `CaptureFieldsToSelect` middleware, when "select" query parameter is not a string. [#197](https://github.com/aedart/athenaeum/issues/197).
 
-## [8.12.0] - 2024-10-21
+## [8.12.0](https://github.com/aedart/athenaeum/compare/8.11.0...8.12.0) - 2024-10-21
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [8.11.0] - 2024-10-02
+## [8.11.0](https://github.com/aedart/athenaeum/compare/8.10.0...8.11.0) - 2024-10-02
 
 ### Changed
 
@@ -729,13 +729,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 * `DatabaseAdapter` fails when attempting to move or copy to the same destination as the source (_adapter now skips performing `move()` or `copy()`, if source and destination are the same_). [#195](https://github.com/aedart/athenaeum/issues/195).
 
-## [8.10.0] - 2024-09-23
+## [8.10.0](https://github.com/aedart/athenaeum/compare/8.9.0...8.10.0) - 2024-09-23
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [8.9.0] - 2024-09-04
+## [8.9.0](https://github.com/aedart/athenaeum/compare/8.8.0...8.9.0) - 2024-09-04
 
 ### Changed
 
@@ -745,19 +745,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 * Incorrect `port` argument, in `BrowserTestCase` (_`--port` expected, but `port` was given as argument_).
 
-## [8.8.0] - 2024-08-07
+## [8.8.0](https://github.com/aedart/athenaeum/compare/8.7.0...8.8.0) - 2024-08-07
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [8.7.0] - 2024-07-22
+## [8.7.0](https://github.com/aedart/athenaeum/compare/8.6.0...8.7.0) - 2024-07-22
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [8.6.0] - 2024-06-27
+## [8.6.0](https://github.com/aedart/athenaeum/compare/8.5.0...8.6.0) - 2024-06-27
 
 ### Changed
 
@@ -767,7 +767,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 * Incorrect contents listing, due to missing separator affix in path (_in `DatabaseAdapter`_). [#193](https://github.com/aedart/athenaeum/issues/193).
 
-## [8.5.0] - 2024-06-18
+## [8.5.0](https://github.com/aedart/athenaeum/compare/8.4.0...8.5.0) - 2024-06-18
 
 ### Changed
 
@@ -777,7 +777,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 * Out-of-memory when attempting to detect mime-type of large file. [#191](https://github.com/aedart/athenaeum/pull/191).
 
-## [8.4.0] - 2024-05-28
+## [8.4.0](https://github.com/aedart/athenaeum/compare/8.3.0...8.4.0) - 2024-05-28
 
 ### Changed
 
@@ -791,19 +791,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 * Incorrect dummy file visibility when created, in `\Aedart\Tests\Integration\Flysystem\Db\Adapters\D0_FileVisibilityTest::canSetVisibilityForFile()` (_mariadb connection was affected_). [#190](https://github.com/aedart/athenaeum/pull/190).
 * Incorrect test assertion of file contents, in `\Aedart\Tests\Integration\Flysystem\Db\Adapters\C0_WriteFilesTest::canUpdateFile()` (_psql connection was affected_). [#190](https://github.com/aedart/athenaeum/pull/190).
 
-## [8.3.0] - 2024-05-07
+## [8.3.0](https://github.com/aedart/athenaeum/compare/8.2.0...8.3.0) - 2024-05-07
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [8.2.0] - 2024-04-23
+## [8.2.0](https://github.com/aedart/athenaeum/compare/8.1.0...8.2.0) - 2024-04-23
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [8.1.0] - 2024-04-07
+## [8.1.0](https://github.com/aedart/athenaeum/compare/8.0.0...8.1.0) - 2024-04-07
 
 ### Added
 
@@ -817,7 +817,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 * `Aedart\Streams\Stream::close()` not compatible with `Psr\Http\Message\StreamInterface::close(): void` (_happens when psr/http-message `v2.0` is required_). [#187](https://github.com/aedart/athenaeum/issues/187).
 
-## [8.0.0] - 2024-03-18
+## [8.0.0](https://github.com/aedart/athenaeum/compare/7.33.0...8.0.0) - 2024-03-18
 
 ### Added
 
@@ -853,7 +853,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 * Missing return type for `\Aedart\Support\AwareOf\Console\CommandBase::execute` (_after upgrade to Symfony `v7.x`_).
 * `RehashPasswordIfNeededTest` fails due to enabled auto-rehash password feature in Laravel.
-* Incorrect quotes for expected SQL, in `BelongsToFilterTest`, `SearchFilterTest`, `SortFilterTest`, `SearchProcessorTest`, and `RelationsFilteringTest` (_caused by updates to SQLite driver in Laravel `v11`_).  
+* Incorrect quotes for expected SQL, in `BelongsToFilterTest`, `SearchFilterTest`, `SortFilterTest`, `SearchProcessorTest`, and `RelationsFilteringTest` (_caused by updates to SQLite driver in Laravel `v11`_).
 * `LaravelExceptionHandler::render()` response violates interface, in `\Aedart\Core` (_A new `AdaptedExceptionHandler` interface has been added which overwrites `render()` return to `void`_). [#153](https://github.com/aedart/athenaeum/issues/153).
 
 ### Removed
@@ -871,19 +871,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 * `\Aedart\Validation\Rules\Concerns\ValidationFailure` (_was deprecated in `v7.4`_).
 * `\Aedart\Tests\Integration\Validation\Concerns\ValidationFailureTest` (_no longer required_).
 
-## [7.33.0] - 2024-03-13
+## [7.33.0](https://github.com/aedart/athenaeum/compare/7.32.0...7.33.0) - 2024-03-13
 
 ### Changed
 
 * Updated dependencies (_last expected service updated in the `v7.x` series._)
 
-## [7.32.0] - 2024-02-29
+## [7.32.0](https://github.com/aedart/athenaeum/compare/7.31.0...7.32.0) - 2024-02-29
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [7.31.0] - 2024-01-25
+## [7.31.0](https://github.com/aedart/athenaeum/compare/7.30.1...7.31.0) - 2024-01-25
 
 ### Changed
 
@@ -891,17 +891,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
-* Remove locked version constraint for `illuminate/*` packages¹. 
+* Remove locked version constraint for `illuminate/*` packages¹.
 
 ¹: _"From version x" constraints were at some point removed by mistake and caused undesired locked/fixed versions of all Laravel packages._
 
-## [7.30.1] - 2024-01-14
+## [7.30.1](https://github.com/aedart/athenaeum/compare/7.30.0...7.30.1) - 2024-01-14
 
 ### Fixed
 
 * Various code style errors (_happened after update of bin dependencies - easy coding standard_).
 
-## [7.30.0] - 2024-01-14
+## [7.30.0](https://github.com/aedart/athenaeum/compare/7.29.0...7.30.0) - 2024-01-14
 
 ### Changed
 
@@ -909,14 +909,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 * Updated "bin" dependencies (_this only affects the Athenaeum mono-repository / maintainers_).
 * Changed test version to PHP `8.1` for the PHPCompatibility check.
 
-## [7.29.0] - 2024-01-02
+## [7.29.0](https://github.com/aedart/athenaeum/compare/7.28.0...7.29.0) - 2024-01-02
 
 ### Changed
 
 * License year bumped to 2024.
 * Updated dependencies (_service update_).
 
-## [7.28.0] - 2023-12-13
+## [7.28.0](https://github.com/aedart/athenaeum/compare/7.27.0...7.28.0) - 2023-12-13
 
 ### Changed
 
@@ -926,49 +926,49 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 * Unable to remove file, due to missing path prefix (_in Flysystem `DatabaseAdapter`_).
 
-## [7.27.0] - 2023-11-24
+## [7.27.0](https://github.com/aedart/athenaeum/compare/7.26.0...7.27.0) - 2023-11-24
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [7.26.0] - 2023-11-17
+## [7.26.0](https://github.com/aedart/athenaeum/compare/7.25.0...7.26.0) - 2023-11-17
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [7.25.0] - 2023-10-25
+## [7.25.0](https://github.com/aedart/athenaeum/compare/7.24.0...7.25.0) - 2023-10-25
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [7.24.0] - 2023-10-02
+## [7.24.0](https://github.com/aedart/athenaeum/compare/7.23.0...7.24.0) - 2023-10-02
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [7.23.0] - 2023-09-15
+## [7.23.0](https://github.com/aedart/athenaeum/compare/7.22.1...7.23.0) - 2023-09-15
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [7.22.1] - 2023-09-04
+## [7.22.1](https://github.com/aedart/athenaeum/compare/7.22.0...7.22.1) - 2023-09-04
 
 ### Fixed
 
 * `InfectionFreeFile` throws exception when invalid file is attempted scanned (_in the AntiVirus package_). [#180](https://github.com/aedart/athenaeum/issues/180).
 
-## [7.22.0] - 2023-09-01
+## [7.22.0](https://github.com/aedart/athenaeum/compare/7.21.0...7.22.0) - 2023-09-01
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [7.21.0] - 2023-08-25
+## [7.21.0](https://github.com/aedart/athenaeum/compare/7.20.0...7.21.0) - 2023-08-25
 
 ### Changed
 
@@ -976,9 +976,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
-* Incorrect expected MIME-Type for `*.xz` files. Before PHP `8.1.22`, the `FileInfoSampler` returned `application/octet-stream`. It now returns `application/x-xz`, which is the correct MIME-Type for `*.xz` files. [#178](https://github.com/aedart/athenaeum/issues/178). 
+* Incorrect expected MIME-Type for `*.xz` files. Before PHP `8.1.22`, the `FileInfoSampler` returned `application/octet-stream`. It now returns `application/x-xz`, which is the correct MIME-Type for `*.xz` files. [#178](https://github.com/aedart/athenaeum/issues/178).
 
-## [7.20.0] - 2023-08-16
+## [7.20.0](https://github.com/aedart/athenaeum/compare/7.19.0...7.20.0) - 2023-08-16
 
 ### Changed
 
@@ -986,33 +986,33 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
-* Missing validation package dependency (_in the AntiVirus package_). [#176](https://github.com/aedart/athenaeum/issues/176). 
+* Missing validation package dependency (_in the AntiVirus package_). [#176](https://github.com/aedart/athenaeum/issues/176).
 
-## [7.19.0] - 2023-08-07
+## [7.19.0](https://github.com/aedart/athenaeum/compare/7.18.1...7.19.0) - 2023-08-07
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [7.18.1] - 2023-07-25
+## [7.18.1](https://github.com/aedart/athenaeum/compare/7.18.0...7.18.1) - 2023-07-25
 
 ### Fixed
 
 * Target `Illuminate\Contracts\Cache\Repository` is not instantiable while building `Illuminate\Console\Scheduling\ScheduleRunCommand`. [#174](https://github.com/aedart/athenaeum/issues/174).
 
-## [7.18.0] - 2023-07-06
+## [7.18.0](https://github.com/aedart/athenaeum/compare/7.17.0...7.18.0) - 2023-07-06
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [7.17.0] - 2023-06-27
+## [7.17.0](https://github.com/aedart/athenaeum/compare/7.16.0...7.17.0) - 2023-06-27
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [7.16.0] - 2023-06-16
+## [7.16.0](https://github.com/aedart/athenaeum/compare/7.15.0...7.16.0) - 2023-06-16
 
 ### Changed
 
@@ -1023,34 +1023,34 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 * ~~Ignored `\Aedart\Streams\Stream` from being scanned by PHPStan, due to incorrect "_`__debugInfo()` is not covariant with return type array of method Aedart\Contracts\Streams\Stream::__debugInfo()_" error message. [#173](https://github.com/aedart/athenaeum/issues/173).~~
 * `Precision` cases documented using PHPDoc (_in Utils package_).
 
-## [7.15.0] - 2023-05-31
+## [7.15.0](https://github.com/aedart/athenaeum/compare/7.14.0...7.15.0) - 2023-05-31
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [7.14.0] - 2023-05-15
+## [7.14.0](https://github.com/aedart/athenaeum/compare/7.13.0...7.14.0) - 2023-05-15
 
 ### Changed
 
 * Updated dependencies (_service update_).
 
-## [7.13.0] - 2023-05-04
+## [7.13.0](https://github.com/aedart/athenaeum/compare/7.12.0...7.13.0) - 2023-05-04
 
 ### Added
 
-* Support for low/high datetime range offset for milliseconds precision, if Eloquent model's datetime format supports it.  
-* Date or datetime `Precision` enum, in utils package. 
+* Support for low/high datetime range offset for milliseconds precision, if Eloquent model's datetime format supports it.
+* Date or datetime `Precision` enum, in utils package.
 
 ### Changed
 
-* Applied datetime format is now derived from Eloquent model (_when query is from a model_), in `DatetimeFilter`. Setting manual format is still supported. 
+* Applied datetime format is now derived from Eloquent model (_when query is from a model_), in `DatetimeFilter`. Setting manual format is still supported.
 
 ### Fixed
 
-* Additional "high" range date constrain for `<=` and `>` causes incorrect results, in `DatetimeFilter`. These constraints have now been removed again.  
+* Additional "high" range date constrain for `<=` and `>` causes incorrect results, in `DatetimeFilter`. These constraints have now been removed again.
 
-## [7.12.0] - 2023-05-03
+## [7.12.0](https://github.com/aedart/athenaeum/compare/7.11.3...7.12.0) - 2023-05-03
 
 ### Added
 
@@ -1060,7 +1060,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 * `DateFilter` and `DateTimeFilter` are now be able to accept RFC 3339 Extended Zulu formatted input and deal with UTC, even when timezone is submitted as `'+00:00'` or `'Z'`.
 
-## [7.11.3] - 2023-04-28
+## [7.11.3](https://github.com/aedart/athenaeum/compare/7.11.2...7.11.3) - 2023-04-28
 
 ### Fixed
 
@@ -1070,7 +1070,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 * `datetimeRangeComparison()` method (_in `BaseFieldFilter`_) because it does not produce correct range, in combination with `!=` filter operator. [#170](https://github.com/aedart/athenaeum/issues/170).
 
-## [7.11.2] - 2023-04-20
+## [7.11.2](https://github.com/aedart/athenaeum/compare/7.11.1...7.11.2) - 2023-04-20
 
 ### Fixed
 
@@ -1081,87 +1081,87 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 * `after()` method in `ApiValidatedRequest`. This method will be removed in the next major version. Replaced by the new `afterValidation()` method.  [#168](https://github.com/aedart/athenaeum/pull/168).
 
-## [7.11.1] - 2023-04-18
+## [7.11.1](https://github.com/aedart/athenaeum/compare/7.11.0...7.11.1) - 2023-04-18
 
 ### Fixed
 
 * Target identifier rules not applied in `ProcessMultipleResourcesRequest`. Rules were wrapped in a closure which never got invoked. [#165](https://github.com/aedart/athenaeum/pull/165).
 
-## [7.11.0] - 2023-04-15
+## [7.11.0](https://github.com/aedart/athenaeum/compare/7.10.1...7.11.0) - 2023-04-15
 
 ### Changed
 
 * Updated minimum required dependencies (_chore_).
 
-## [7.10.1] - 2023-04-07
+## [7.10.1](https://github.com/aedart/athenaeum/compare/7.10.0...7.10.1) - 2023-04-07
 
 ### Fixed
 
 * Missing implementation of abstract `setUpTheTestEnvironmentTraitToBeIgnored` (_declared in `\Orchestra\Testbench\Concerns\Testing`, since Orchestra Testbench `v8.4.0`_).
 
-## [7.10.0] - 2023-03-26
+## [7.10.0](https://github.com/aedart/athenaeum/compare/7.9.1...7.10.0) - 2023-03-26
 
 ### Changed
 
 * Migrated documentation to use [vuepress v2](https://v2.vuepress.vuejs.org/). Also given the docs an improved look & feel. [#163](https://github.com/aedart/athenaeum/issues/163).
 
-## [7.9.1] - 2023-03-17
+## [7.9.1](https://github.com/aedart/athenaeum/compare/7.9.0...7.9.1) - 2023-03-17
 
 ### Fixed
 
-* Default Eloquent Etag is not unique after it has been updated, due to `updated_at` not correctly obtained, in `EloquentEtag` concern.  
+* Default Eloquent Etag is not unique after it has been updated, due to `updated_at` not correctly obtained, in `EloquentEtag` concern.
 
-## [7.9.0] - 2023-03-17
+## [7.9.0](https://github.com/aedart/athenaeum/compare/7.8.0...7.9.0) - 2023-03-17
 
 ### Changed
 
 * `GenericResource` now accepts a `callable` etag, which is invoked when the etag is requested from the resource.
-* `CreateSingleResourceRequest`, and `ShowSingleResourceRequest` now use a callback to resolve resource's etag, which increases performance in situations when no request is not conditional (_no preconditions requested_). 
+* `CreateSingleResourceRequest`, and `ShowSingleResourceRequest` now use a callback to resolve resource's etag, which increases performance in situations when no request is not conditional (_no preconditions requested_).
 
-## [7.8.0] - 2023-03-16
+## [7.8.0](https://github.com/aedart/athenaeum/compare/7.7.2...7.8.0) - 2023-03-16
 
 ### Added
 
 * `RouteParametersValidation` concern, in Http Api package.
 
-## [7.7.2] - 2023-03-15
+## [7.7.2](https://github.com/aedart/athenaeum/compare/7.7.1...7.7.2) - 2023-03-15
 
 ### Fixed
 
-* `$record` argument ignored when authorizing found record, in `ShowSingleResourceRequest`, `UpdateSingleResourceRequest` and `DeleteSingleResourceRequest`. 
+* `$record` argument ignored when authorizing found record, in `ShowSingleResourceRequest`, `UpdateSingleResourceRequest` and `DeleteSingleResourceRequest`.
 
-## [7.7.1] - 2023-03-14
+## [7.7.1](https://github.com/aedart/athenaeum/compare/7.7.0...7.7.1) - 2023-03-14
 
 ### Fixed
 
-* Call to undefined `getStatusCode()`, when no Http status provided and given exception is not instance of `HttpExceptionInterface`, in `ApiErrorResponse::makeFor()`. 
+* Call to undefined `getStatusCode()`, when no Http status provided and given exception is not instance of `HttpExceptionInterface`, in `ApiErrorResponse::makeFor()`.
 
-## [7.7.0] - 2023-03-13
+## [7.7.0](https://github.com/aedart/athenaeum/compare/7.6.0...7.7.0) - 2023-03-13
 
 ### Changed
 
 * `getModel()` is now able to return assigned model from new `usingModel()` method, in `BaseRelationReference`.
 
-## [7.6.0] - 2023-03-13
+## [7.6.0](https://github.com/aedart/athenaeum/compare/7.5.0...7.6.0) - 2023-03-13
 
 ### Added
 
 * `asSingleModel()` and `asMultipleModels()` shortcut methods for determining how to format loaded relation, in `BaseRelationReference`.
 
-## [7.5.0] - 2023-03-12
+## [7.5.0](https://github.com/aedart/athenaeum/compare/7.4.0...7.5.0) - 2023-03-12
 
 ### Added
 
 * [`Pipeline` and `PipelineHub`](https://laravel.com/docs/10.x/helpers#pipeline) aware-of helpers, in Support package.
 * `PasswordBroker` and `PasswordBrokerManager` aware-of helpers, in Support package.
 
-### Change
+### Changed
 
 * Minimum required version of Laravel packages changed to `v10.3`.
 * Reduced `sample_size` to 512 bytes, for "file-info" in tests, for the Mime Types package (_Now in accordance with official documentation_).
 * Improved documentation regarding supported types, for the Configuration package.
 
-## [7.4.0] - 2023-03-01
+## [7.4.0](https://github.com/aedart/athenaeum/compare/7.3.0...7.4.0) - 2023-03-01
 
 ### Added
 
@@ -1176,7 +1176,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 * Renamed internal `performCopy()` to `copySourceToTarget()` in `Copying` concern in Stream package.
 * Refactored internal `outputSingleRange()` method in `DownloadStream`. Now uses stream `buffer()` method.
 * Improved method description of `copy()` and `copyTo()` methods, in `FileStream`.
-* Improved documentation regarding which read methods automatically rewinds the stream. 
+* Improved documentation regarding which read methods automatically rewinds the stream.
 
 ### Fixed
 
@@ -1185,23 +1185,23 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Deprecated
 
-* All concerns in the `\Aedart\Validation\Rules\Concerns\*` namespace. These will be removed in the next major version. 
+* All concerns in the `\Aedart\Validation\Rules\Concerns\*` namespace. These will be removed in the next major version.
 * `\Aedart\Contracts\Validation\FailedState`. Will be removed in the next major version.
-* `\Aedart\Validation\Rules\BaseRule`. Will be removed in the next major version. Use `\Aedart\Validation\Rules\BaseValidationRule` instead. 
+* `\Aedart\Validation\Rules\BaseRule`. Will be removed in the next major version. Use `\Aedart\Validation\Rules\BaseValidationRule` instead.
 
-## [7.3.0] - 2023-02-23
+## [7.3.0](https://github.com/aedart/athenaeum/compare/7.2.0...7.3.0) - 2023-02-23
 
 ### Added
 
 * Translation package, with a profile-based translation exporter component.
 * Laravel Translation Loader aware component, in Support package.
 
-## [7.2.0] - 2023-02-19
+## [7.2.0](https://github.com/aedart/athenaeum/compare/7.1.0...7.2.0) - 2023-02-19
 
 ### Added
 
 * Support for parsing `*.neon` files, in Config package.
-* Enabled static analysis of all source code, using [PHPStan](https://phpstan.org/). 
+* Enabled static analysis of all source code, using [PHPStan](https://phpstan.org/).
 
 ### Changed
 
@@ -1214,13 +1214,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 * `GuzzleHttp\Psr7\stream_for` not found, in `InvalidHttpMessage` (_test utility_)
 * Incorrect check of trait usage by service provider, in Service `RegistrarTest`
 
-## [7.1.0] - 2023-02-18
+## [7.1.0](https://github.com/aedart/athenaeum/compare/7.0.1...7.1.0) - 2023-02-18
 
-### Added 
+### Added
 
 * Authentication package, with a Laravel Fortify action for rehashing user's password after login.
 
-### Changed 
+### Changed
 
 * `ApplicationInitiator` now offers utilities to set `APP_KEY`, in Testing package.
 * `$enablesPackageDiscoveries` set to `false` in `ApplicationInitiator` (_was previously not specified_).
@@ -1234,27 +1234,27 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 * Incorrect return type for `__debugInfo()`, in `\Aedart\Testing\Helpers\Http\MultipartResponse` and `\Aedart\Testing\Helpers\Http\MultipartContent`.
 * Summation collection unit test has a high probability of failure, due to weak generated random number.
 
-## [7.0.1] - 2023-02-16
+## [7.0.1](https://github.com/aedart/athenaeum/compare/7.0.0...7.0.1) - 2023-02-16
 
 ### Fixed
 
 * Invalid `illuminate/testing` version constraint in Testing package.
 
-## [7.0.0] - 2023-02-16
+## [7.0.0](https://github.com/aedart/athenaeum/compare/7.0.0-alpha.1...7.0.0) - 2023-02-16
 
-###  Fixed
+### Fixed
 
-* Interdependencies of all Athenaeum packages. Force release major version `7.0.0`¹. 
+* Interdependencies of all Athenaeum packages. Force release major version `7.0.0`¹.
 
 ¹: _This issue was caused by [monorepo builder](https://github.com/symplify/monorepo-builder/issues/25) and prevented correct version download of the alpha pre-releases._
 
-## [7.0.0-alpha.1] - 2023-02-16
+## [7.0.0-alpha.1](https://github.com/aedart/athenaeum/compare/7.0.0-alpha...7.0.0-alpha.1) - 2023-02-16
 
-###  Fixed
+### Fixed
 
-* Split workflow fails to push packages, due to strange [directory ownership issue of `/tmp/monorepo_split/build_directory`](https://github.com/danharrin/monorepo-split-github-action/pull/44). 
+* Split workflow fails to push packages, due to strange [directory ownership issue of `/tmp/monorepo_split/build_directory`](https://github.com/danharrin/monorepo-split-github-action/pull/44).
 
-## [7.0.0-alpha] - 2023-02-16
+## [7.0.0-alpha](https://github.com/aedart/athenaeum/compare/6.8.1...7.0.0-alpha) - 2023-02-16
 
 ### Added
 
@@ -1263,7 +1263,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 * Support for uploading data using a stream, via `attachStream()` method, in Http Clients package.
 * `DownloadStream` response helper that is able to output an entire attachment, single part, or multipart (_range download_), in ETags package.
 * `HttpCaching` concern in `ApiResource`, which can make it easier to set Http Cache Control headers.
-* `HasArbitraryData` interface and a default implementation in `ArbitraryData` concern, as part of the utils package. 
+* `HasArbitraryData` interface and a default implementation in `ArbitraryData` concern, as part of the utils package.
 * `sync()` method added for `FileStream`. [#105](https://github.com/aedart/athenaeum/issues/105).
 * `BaseSearchQuery` and `BaseSortingQuery` abstractions for custom filtering queries via `SearchFilter` or `SortFilter`, in the filters package.
 * `Database` utility component, in the database package.
@@ -1281,7 +1281,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 * `asMicroSeconds()` in the `Duration` util.
 * `setAllowedDateFormats()` in `DateFilter`.
 * `setDatabaseDatetimeFormat()` in `BaseFieldFilter` abstraction.
-* Several `is{status}` methods added in Response `Status`, as well as additional Http status code utilities. 
+* Several `is{status}` methods added in Response `Status`, as well as additional Http status code utilities.
 * `now()` in the `Duration` util.
 * `to()` method in Memory `Unit` util.
 * Test `Response` utility.
@@ -1298,7 +1298,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 * `DateFilter::allowedDateFormats()` visibility changed to public and now returns default date / datetime formats, when none specified.
 * `ApiResourceServiceProvider` changed to be an aggregate service provider that automatically registers `ETagsServiceProvider`.
 * `SearchFilter` no longer applies unnecessary query constraint (_the first comparison constraint_).
-* Dispatching "multiple models changed", via `ModelChangedEvents::dispatchMultipleModelsChanged` no longer skips all models, if the first is marked as "skip next recording", in audit package.  
+* Dispatching "multiple models changed", via `ModelChangedEvents::dispatchMultipleModelsChanged` no longer skips all models, if the first is marked as "skip next recording", in audit package.
 * `$models` attribute (_public_) can no longer be an `array`, in `MultipleModelsChanged`. Attribute must be of `Collection` instance.
 * `ModelChangedEvents` has been redesigned to accept all supported arguments for model changed events.
 * `publicPath()` and `langPath()` method signatures changes, in Core `Application`. Methods are now inherited from Laravel's `Application` interface (_Laravel `v10.x`_).
@@ -1322,11 +1322,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
-* `DatetimeFilter` does not accept dates formatted as RFC3339 with `"Z"` (_Zulu_). 
+* `DatetimeFilter` does not accept dates formatted as RFC3339 with `"Z"` (_Zulu_).
 * Typed property `Duration::$microTimeStamp` must not be accessed before initialization.
 * Monorepo builder configuration broken after update.
 * Code style of all packages. Easy coding standard configuration, in `ecs.php`, was previously not applied correctly.
-
 
 ### Deprecated
 
@@ -1339,19 +1338,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 * `SearchProcessor::language()`. Features didn't work as intended. No replacement has been implemented.
 * `Str::tree()`. Replaced by `Arr::tree()`.
 
-## [6.8.1] - 2023-01-19
+## [6.8.1](https://github.com/aedart/athenaeum/compare/6.8.0...6.8.1) - 2023-01-19
 
 ### Fixed
 
 * Type Error when attempting to parse etags collection from Http header value that was set to `null`, in `\Aedart\ETags\Mixins\RequestETagsMixin::etagsFrom()`.
 
-## [6.8.0] - 2023-01-09
+## [6.8.0](https://github.com/aedart/athenaeum/compare/6.7.0...6.8.0) - 2023-01-09
 
 ### Changed
 
 * Bumped license year.
 
-## [6.7.0] - 2022-12-03
+## [6.7.0](https://github.com/aedart/athenaeum/compare/6.6.0...6.7.0) - 2022-12-03
 
 ### Changed
 
@@ -1365,7 +1364,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 * `language()` method in `SearchProcessor`. This method has no effect on the search processor, nor its underlying `SearchFilter`. [#125](https://github.com/aedart/athenaeum/issues/125).
 
-## [6.6.0] - 2022-11-28
+## [6.6.0](https://github.com/aedart/athenaeum/compare/6.5.2...6.6.0) - 2022-11-28
 
 ### Added
 
@@ -1378,9 +1377,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
-* Default configuration directory changed to `config/`, to match a default Laravel application (_fixed in documentation_). 
+* Default configuration directory changed to `config/`, to match a default Laravel application (_fixed in documentation_).
 
-## [6.5.2] - 2022-11-13
+## [6.5.2](https://github.com/aedart/athenaeum/compare/6.5.1...6.5.2) - 2022-11-13
 
 ### Fixed
 
@@ -1390,13 +1389,13 @@ This defect was introduced by `orchestra/testbench`, from ` v7.12.0`, in which t
 Several tests assumed that a "testing" connection was available and attempted to use it.
 A custom `TestingConnection` util class now ensures such a connection exists for affected tests.
 
-## [6.5.1] - 2022-11-04
+## [6.5.1](https://github.com/aedart/athenaeum/compare/6.5.0...6.5.1) - 2022-11-04
 
 ### Fixed
 
 * Unintended filter criteria overwrite in `ConstraintsProcessor`. [#117](https://github.com/aedart/athenaeum/issues/117), [#118](https://github.com/aedart/athenaeum/pull/118).
 
-## [6.5.0] - 2022-10-23
+## [6.5.0](https://github.com/aedart/athenaeum/compare/6.4.0...6.5.0) - 2022-10-23
 
 ### Added
 
@@ -1404,9 +1403,9 @@ A custom `TestingConnection` util class now ensures such a connection exists for
 
 ### Changed
 
-* CI environment now runs on Ubuntu 22.04. Also added minor improvements to the PHP settings. 
+* CI environment now runs on Ubuntu 22.04. Also added minor improvements to the PHP settings.
 
-## [6.4.0] - 2022-09-18
+## [6.4.0](https://github.com/aedart/athenaeum/compare/6.3.0...6.4.0) - 2022-09-18
 
 ### Added
 
@@ -1418,13 +1417,13 @@ A custom `TestingConnection` util class now ensures such a connection exists for
 
 ### Deprecated
 
-* `\Aedart\Utils\Str::tree()`, replaced by `\Aedart\Utils\Arr::tree()`. Method will be removed in next major version. 
+* `\Aedart\Utils\Str::tree()`, replaced by `\Aedart\Utils\Arr::tree()`. Method will be removed in next major version.
 
 ### Fixed
 
-* Uncaught Error: Class "Normalizer" not found, in monorepo builder (_vendor-bin dependency_). 
+* Uncaught Error: Class "Normalizer" not found, in monorepo builder (_vendor-bin dependency_).
 
-## [6.3.0] - 2022-07-14
+## [6.3.0](https://github.com/aedart/athenaeum/compare/6.2.1...6.3.0) - 2022-07-14
 
 ### Changed
 
@@ -1435,7 +1434,7 @@ A custom `TestingConnection` util class now ensures such a connection exists for
 
 * Broken test in `DatabaseAdapterTest`, due to update in either PHPUnit or Codeception's way of handling "data providers".
 
-## [6.2.1] - 2022-05-28
+## [6.2.1](https://github.com/aedart/athenaeum/compare/6.2.0...6.2.1) - 2022-05-28
 
 ### Fixed
 
@@ -1447,7 +1446,7 @@ A custom `TestingConnection` util class now ensures such a connection exists for
 
 * Upgraded min. required version of `guzzlehttp/guzzle` to `7.4.3`, due to [Cross-domain cookie leakage](https://github.com/guzzle/guzzle/security/advisories/GHSA-cwmx-hcrq-mhc3).
 
-## [6.2.0] - 2022-05-11
+## [6.2.0](https://github.com/aedart/athenaeum/compare/6.1.1...6.2.0) - 2022-05-11
 
 ### Added
 
@@ -1455,34 +1454,34 @@ A custom `TestingConnection` util class now ensures such a connection exists for
 
 ### Fixed
 
-* `file` driver not found in Core application / Maintenance Mode. This was caused due to missing default configuration for maintenance mode, and after Laravel `v9.9` added a default value for their configuration. 
+* `file` driver not found in Core application / Maintenance Mode. This was caused due to missing default configuration for maintenance mode, and after Laravel `v9.9` added a default value for their configuration.
 
-## [6.1.1] - 2022-04-27
+## [6.1.1](https://github.com/aedart/athenaeum/compare/6.1.0...6.1.1) - 2022-04-27
 
 ### Fixed
 
 * Incorrect setter method signature, in `\Aedart\Support\Helpers\Database\DbTrait`
 
-## [6.1.0] - 2022-04-25
+## [6.1.0](https://github.com/aedart/athenaeum/compare/6.0.2...6.1.0) - 2022-04-25
 
 ### Changed
 
-* `\Aedart\Utils\Version::application()` can now accept a path to a "version file" (_optional_), which replaces the default obtain version information from composer. [#108](https://github.com/aedart/athenaeum/issues/108) 
+* `\Aedart\Utils\Version::application()` can now accept a path to a "version file" (_optional_), which replaces the default obtain version information from composer. [#108](https://github.com/aedart/athenaeum/issues/108)
 
-## [6.0.2] - 2022-04-07
+## [6.0.2](https://github.com/aedart/athenaeum/compare/6.0.1...6.0.2) - 2022-04-07
 
 ### Fixed
 
 * Unintended version lock of required Laravel packages in `composer.json`.
 
-## [6.0.1] - 2022-04-05
+## [6.0.1](https://github.com/aedart/athenaeum/compare/6.0.0...6.0.1) - 2022-04-05
 
 ### Fixed
 
 * Missing `aedart/athenaeum-mime-types` dependency in streams package.
 * "src refspec master does not match any" in Monorepo builder script.
 
-## [6.0.0] - 2022-04-05
+## [6.0.0](https://github.com/aedart/athenaeum/compare/5.27.0...6.0.0) - 2022-04-05
 
 ### Added
 
@@ -1493,7 +1492,7 @@ A custom `TestingConnection` util class now ensures such a connection exists for
 * `EnvironmentHandler` interface in Core package, as a replacement for the application environment related methods, that were removed from Laravel's foundation `Application` interface in version `9.x`. [#85](https://github.com/aedart/athenaeum/pull/85)
 * `whereSlugNotIn()` method in `\Aedart\Database\Models\Concerns\Slugs` (_`Sluggable` interface also defines method_). [#64](https://github.com/aedart/athenaeum/issues/64).
 * `fetchAll()` method for the `HasMany` relation, in Redmine package. [#57](https://github.com/aedart/athenaeum/issues/57).
-* Optional `$mode` argument has been added to `\Aedart\Utils\Math::applySeed()`, which specifies the seeding algorithm to use. 
+* Optional `$mode` argument has been added to `\Aedart\Utils\Math::applySeed()`, which specifies the seeding algorithm to use.
 * Optional seeding algorithm `$mode` argument has been added to `\Aedart\Utils\Arr::randomElement()`.
 * `hasCallback()` and `hasFallback()` methods added in `\Aedart\Utils\Helpers\Invoker`.
 * Documentation for `\Aedart\Utils\Arr::differenceAssoc()` (_previously undocumented. Method was added in `v5.17`_). [#45](https://github.com/aedart/athenaeum/issues/45).
@@ -1516,7 +1515,7 @@ A custom `TestingConnection` util class now ensures such a connection exists for
 * `all()` method added in `ApiResource` interface (_change is only breaking if you have custom implementation of interface_). [#54](https://github.com/aedart/athenaeum/issues/54).
 * `fresh()` method added in Http Client `Manager` (_change is only breaking if you have custom implementation of interface_). [#51](https://github.com/aedart/athenaeum/issues/51).
 * `PathsContainer` is now aware of "lang path" (_path to language files / directory_). The core application has also been modified to offer a `langPath()` method. [#76](https://github.com/aedart/athenaeum/issues/76).
-* Replaced `\DateTime` with `\DateTimeInterface` for all date related aware-of helpers. The `\Aedart\Contracts\Utils\DataTypes::DATE_TIME_TYPE` has also been changed. [#75](https://github.com/aedart/athenaeum/issues/75). 
+* Replaced `\DateTime` with `\DateTimeInterface` for all date related aware-of helpers. The `\Aedart\Contracts\Utils\DataTypes::DATE_TIME_TYPE` has also been changed. [#75](https://github.com/aedart/athenaeum/issues/75).
 * `SearchFilter` no longer uses `StopWords` concern (_concern has been removed_). [#63](https://github.com/aedart/athenaeum/issues/63).
 * Return type of `package()` and `application()` is now set to `\Aedart\Contracts\Utils\Packages\Version`, in `\Aedart\Utils\Version`.  [#68](https://github.com/aedart/athenaeum/issues/68).
 * `PackageVersionException` is now thrown, when version cannot be obtained for a package, in `\Aedart\Utils\Version::package()`. [#68](https://github.com/aedart/athenaeum/issues/68).
@@ -1526,14 +1525,14 @@ A custom `TestingConnection` util class now ensures such a connection exists for
 **Non-breaking Changes**
 
 * `CHANGELOG.md` is now formatted according to [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
-* `when()` and `unless()` methods accept a `callable` as the result argument. [#81](https://github.com/aedart/athenaeum/issues/81). 
+* `when()` and `unless()` methods accept a `callable` as the result argument. [#81](https://github.com/aedart/athenaeum/issues/81).
 * `storage_path()` helper in Core package will now pass `$path` argument to application `storagePath()` method, when application is available (_`$path` argument added in Laravel `v9.x`_).
 * Core `Application` uses `'json'` file based maintenance mode as driver, when application state is "down". [#67](https://github.com/aedart/athenaeum/issues/67).
 * `application()` method no longer uses git to obtain application's version. It now relies on Composer's `InstalledVersions::getRootPackage()`, in `\Aedart\Utils\Version`. [#68](https://github.com/aedart/athenaeum/issues/68).
 * Refactored `ModelHasChanged` and `MultipleModelsChanged` events. Both events are now a bit more fluent, in Audit package.
 * Refactored event listeners for Audit package. Listeners now inherit from base `RecordsEntries` abstraction.
 * Replaced `fzaninotto/faker` package with `fakerphp/faker`. [#23](https://github.com/aedart/athenaeum/issues/23).
-* Replaced property calls with method calls, on faker instance throughout many tests (_PHP faker deprecated several properties since `v1.14`_). [#23](https://github.com/aedart/athenaeum/issues/23).  
+* Replaced property calls with method calls, on faker instance throughout many tests (_PHP faker deprecated several properties since `v1.14`_). [#23](https://github.com/aedart/athenaeum/issues/23).
 * Upgraded to [Symplify Monorepo Builder](https://github.com/symplify/monorepo-builder) `v10.x`. [#60](https://github.com/aedart/athenaeum/issues/60), [#65](https://github.com/aedart/athenaeum/pull/65).
 * `\Aedart\Utils\Dates\Duration` now inherits from `Stringable`.
 * `castAsDate()` now also accepts `DateTimeInterface` as argument, in `ArrayDto`. [#82](https://github.com/aedart/athenaeum/issues/82)
@@ -1567,10 +1566,10 @@ Core `Application` (_methods were not supported to begin with. They were defined
 * `\Illuminate\Session\SessionManager` imported into `\Aedart\Contracts\Support\Helpers\Session\SessionManagerAware` interface. This created unintended dependency on Laravel package.
 * `\Illuminate\View\Compilers\BladeCompiler` imported into `\Aedart\Contracts\Support\Helpers\View\BladeAware` interface. This created unintended dependency on Laravel package.
 * `$_ENV['APP_ENV']` and `$_SERVER['APP_ENV']` not unset after each Application test, causing environment detecting tests to fail, in `\Aedart\Testing\Athenaeum\ApplicationInitiator`.
-* `Codeception\TestCase\Test` class not found, in `\Aedart\Tests\Integration\Laravel\ApplicationInitiatorTest` (_happened after upgrade to the latest version of Codeception_). 
+* `Codeception\TestCase\Test` class not found, in `\Aedart\Tests\Integration\Laravel\ApplicationInitiatorTest` (_happened after upgrade to the latest version of Codeception_).
 * `LoadSpecifiedConfiguration` may not inherit from final class. `\Aedart\Testing\Laravel\Bootstrap\LoadSpecifiedConfiguration` no longer inherits from `Orchestra\Testbench\Bootstrap\LoadConfiguration`, which has been declared final (_happened after upgrade to the latest version of Orchestra_).
 
-## [5.27.0] - 2022-01-31
+## [5.27.0](https://github.com/aedart/athenaeum/compare/5.26.0...5.27.0) - 2022-01-31
 
 ### Added
 
@@ -1591,13 +1590,13 @@ Will be removed in next major version (_in audit package_).
 
 * `$performedAt` argument ignored in `\Aedart\Audit\Events\ModelHasChanged`.
 
-## [5.26.0] - 2022-01-03
+## [5.26.0](https://github.com/aedart/athenaeum/compare/5.25.0...5.26.0) - 2022-01-03
 
 ### Changed
 
 * Bumped license year.
 
-## [5.25.0] - 2021-12-14
+## [5.25.0](https://github.com/aedart/athenaeum/compare/5.24.2...5.25.0) - 2021-12-14
 
 ### Changed
 
@@ -1614,19 +1613,19 @@ Will be removed in next major version (_in audit package_).
 
 * The `StopWords` concern has now been deprecated and `SearchFilter` no longer automatically removes anything from given search term. [#63](https://github.com/aedart/athenaeum/issues/63).
 
-## [5.24.2] - 2021-12-10
+## [5.24.2](https://github.com/aedart/athenaeum/compare/5.24.1...5.24.2) - 2021-12-10
 
 ### Fixed
 
 * `required` validation rule triggered, despite valid value given in `DateFilter`. This happened only when field contained a table name prefix, e.g. "users.created_at".
 
-## [5.24.1] - 2021-12-09
+## [5.24.1](https://github.com/aedart/athenaeum/compare/5.24.0...5.24.1) - 2021-12-09
 
 ### Fixed
 
 * Unable to use string value in `BelongsToFilter`, due to incorrect assertion.
 
-## [5.24.0] - 2021-12-08
+## [5.24.0](https://github.com/aedart/athenaeum/compare/5.23.0...5.24.0) - 2021-12-08
 
 ### Added
 
@@ -1637,7 +1636,7 @@ Will be removed in next major version (_in audit package_).
 * Allowing `FieldCriteria` instances to be given in the `fitlers()`, in `ConstraintsProcessor`. This allows for more advanced filters setup.
 * Example of `BaseFiltersBuilder` now uses a custom method for the sortable properties to columns map, in documentation.
 
-## [5.23.0] - 2021-12-02
+## [5.23.0](https://github.com/aedart/athenaeum/compare/5.22.4...5.23.0) - 2021-12-02
 
 ### Added
 
@@ -1648,45 +1647,45 @@ Will be removed in next major version (_in audit package_).
 
 * `DatetimeFilter` fails matching full date and time. New comparison logic has been added. Previously used Laravel's `whereDate()` query, which yielded incorrect results.
 
-## [5.22.4] - 2021-11-29
+## [5.22.4](https://github.com/aedart/athenaeum/compare/5.22.3...5.22.4) - 2021-11-29
 
 ### Fixed
 
 * `SearchFilter` not applied when `'0'` given as search term.
 
-## [5.22.3] - 2021-11-29
+## [5.22.3](https://github.com/aedart/athenaeum/compare/5.22.2...5.22.3) - 2021-11-29
 
 ### Fixed
 
 * `SearchProcessor` not applied when `'0'` given as search term.
 
-## [5.22.2] - 2021-11-24
+## [5.22.2](https://github.com/aedart/athenaeum/compare/5.22.1...5.22.2) - 2021-11-24
 
 ### Fixed
 
 * Incorrect value assertion for `NumericFilter`, when `is_null` or `not_null` operators used.
 * Applies list of numeric values validation, when neither `in` or `not_in` operator set, in `NumericFilter`.
 
-## [5.22.1] - 2021-11-18
+## [5.22.1](https://github.com/aedart/athenaeum/compare/5.22.0...5.22.1) - 2021-11-18
 
 ### Fixed
 
 * Too aggressive stop-word removal, removes more than it should, in Filters package's `StopWords` concern.
 
-## [5.22.0] - 2021-11-17
+## [5.22.0](https://github.com/aedart/athenaeum/compare/5.21.0...5.22.0) - 2021-11-17
 
 ### Added
 
 * Filters package. Offers a way to create query filters, based on received http query parameters. [#59](https://github.com/aedart/athenaeum/pull/59).
 
-## [5.21.0] - 2021-11-05
+## [5.21.0](https://github.com/aedart/athenaeum/compare/5.20.0...5.21.0) - 2021-11-05
 
 ### Added
 
 * Query `Filter` and `FieldFilter` abstractions, in database package.
 * `Filtering` concern for Eloquent models, in database package.
 
-## [5.20.0] - 2021-09-09
+## [5.20.0](https://github.com/aedart/athenaeum/compare/5.19.0...5.20.0) - 2021-09-09
 
 ### Added
 
@@ -1696,7 +1695,7 @@ Will be removed in next major version (_in audit package_).
 
 * Unable to run database migrations in tests. [#55](https://github.com/aedart/athenaeum/issues/55).
 
-## [5.19.0] - 2021-09-07
+## [5.19.0](https://github.com/aedart/athenaeum/compare/5.18.1...5.19.0) - 2021-09-07
 
 ### Added
 
@@ -1712,25 +1711,25 @@ Will be removed in next major version (_in audit package_).
 * Call to undefined `GuzzleHttp\Psr7\parse_query()`, in the `C1_QueryTest` Http Client tests. [#49](https://github.com/aedart/athenaeum/issues/49).
 * A few broken links (_incorrect paths_) in the documentation.
 
-## [5.18.1] - 2021-07-13
+## [5.18.1](https://github.com/aedart/athenaeum/compare/5.18.0...5.18.1) - 2021-07-13
 
 ### Fixed
 
 * Array to string conversion error when comparing arrays, that contain nested empty arrays - in `Arr::differenceAssoc()`. [#47](https://github.com/aedart/athenaeum/issues/47).
 
-## [5.18.0] - 2021-06-30
+## [5.18.0](https://github.com/aedart/athenaeum/compare/5.17.0...5.18.0) - 2021-06-30
 
 ### Added
 
 * `SemanticVersion` validation rule.
 
-## [5.17.0] - 2021-06-28
+## [5.17.0](https://github.com/aedart/athenaeum/compare/5.16.0...5.17.0) - 2021-06-28
 
 ### Added
 
 * `differenceAssoc()` method in `Arr`. Able to compute the difference of multidimensional arrays.
 
-## [5.16.0] - 2021-05-26
+## [5.16.0](https://github.com/aedart/athenaeum/compare/5.15.0...5.16.0) - 2021-05-26
 
 ### Added
 
@@ -1740,7 +1739,7 @@ Will be removed in next major version (_in audit package_).
 
 * `originalData()` and `changedData()` now invoke the new format data methods, in the `RecordsChanges` trait, Audit package.
 
-## [5.15.0] - 2021-05-07
+## [5.15.0](https://github.com/aedart/athenaeum/compare/5.14.1...5.15.0) - 2021-05-07
 
 ### Changed
 
@@ -1755,26 +1754,26 @@ Will be removed in next major version (_in audit package_).
 * Fails inserting a new audit trail entry into database when user no longer exists, in `RecordAuditTrailEntry` listener.
   User existence is now checked before inserting new entry. If the user does not exist, then `null` is set as the audit trail entry's user reference.
 
-## [5.14.1] - 2021-05-06
+## [5.14.1](https://github.com/aedart/athenaeum/compare/5.14.0...5.14.1) - 2021-05-06
 
 ### Fixed
 
 * Update events were not triggered / dispatched correctly, because they were invoked after database transactions, in `ModelObserver` from the Audit package.
   Changed the `$afterCommit` to `false` as the default value, to overcome this issue.
 
-## [5.14.0] - 2021-05-06
+## [5.14.0](https://github.com/aedart/athenaeum/compare/5.13.2...5.14.0) - 2021-05-06
 
 ### Added
 
 * Possibility to skip recording a model's changes, via the `skipRecordingNextChange` method, in `RecordsChanges` trait.
 
-## [5.13.2] - 2021-05-05
+## [5.13.2](https://github.com/aedart/athenaeum/compare/5.13.1...5.13.2) - 2021-05-05
 
 ### Fixed
 
 * Soft-deleted models not able to be eager-loaded in `AuditTrail` model (_auditable relation_).
 
-## [5.13.1] - 2021-05-04
+## [5.13.1](https://github.com/aedart/athenaeum/compare/5.13.0...5.13.1) - 2021-05-04
 
 ### Fixed
 
@@ -1782,20 +1781,20 @@ Will be removed in next major version (_in audit package_).
   In other words, a previous / past `updated_at` value could be applied, which would be incorrect and inconsistent of with when a given event or action was performed.
   `performed_at` value no defaults to current date time.
 
-## [5.13.0] - 2021-04-29
+## [5.13.0](https://github.com/aedart/athenaeum/compare/5.12.0...5.13.0) - 2021-04-29
 
 ### Changed
 
 * Extracted timestamp attributes names into own method, in `RecordsChanges` trait (_Audit package_), so that they can be obtained easier. This should allow better customisation of which fields to hide for Audit Trail entries.
 
-## [5.12.0] - 2021-04-28
+## [5.12.0](https://github.com/aedart/athenaeum/compare/5.11.0...5.12.0) - 2021-04-28
 
 ### Added
 
 * Audit package; a way to automatically record Eloquent Model changes. [#43](https://github.com/aedart/athenaeum/pull/43)
 * `Invoker` component, in `Utils` package.
 
-## [5.11.0] - 2021-04-19
+## [5.11.0](https://github.com/aedart/athenaeum/compare/5.10.1...5.11.0) - 2021-04-19
 
 ### Added
 
@@ -1807,13 +1806,13 @@ Will be removed in next major version (_in audit package_).
 
 * Incorrect permissions check, in `\Aedart\Acl\Traits\HasRoles::hasPermission`. Was unable to grant permission to a user, if permission was granted to multiple roles.
 
-## [5.10.1] - 2021-03-25
+## [5.10.1](https://github.com/aedart/athenaeum/compare/5.10.0...5.10.1) - 2021-03-25
 
 ### Fixed
 
 * Fix ACL models not respecting database connection in transactions. In situations when a custom connection was set or resolved, the ALC Permissions `Group` and `Role` didn't use that given connection in their custom creation or update methods.
 
-## [5.10.0] - 2021-03-25
+## [5.10.0](https://github.com/aedart/athenaeum/compare/5.9.0...5.10.0) - 2021-03-25
 
 ### Added
 
@@ -1825,13 +1824,13 @@ Will be removed in next major version (_in audit package_).
 * Removed unnecessary `$slug` merge into `$values` parameter in `Slugs::findOrCreateBySlug`, in Database package. [#40](https://github.com/aedart/athenaeum/pull/40).
 * Replaced manual transaction rollback handling in `createWithPermissions()` method, inside ACL Permissions `Group` model. Now using Laravel's `DB::transaction()` method instead. [#41](https://github.com/aedart/athenaeum/pull/41).
 
-## [5.9.0] - 2021-03-23
+## [5.9.0](https://github.com/aedart/athenaeum/compare/5.8.0...5.9.0) - 2021-03-23
 
 ### Added
 
 * Validation package that is intended to offer various rules and other validation related utilities. Presently, it only contains an `AlphaDashDot` rule. [#37](https://github.com/aedart/athenaeum/pull/37).
 
-## [5.8.0] - 2021-03-21
+## [5.8.0](https://github.com/aedart/athenaeum/compare/5.7.0...5.8.0) - 2021-03-21
 
 ### Added
 
@@ -1846,7 +1845,7 @@ Will be removed in next major version (_in audit package_).
 
 ¹: _Orchestra's `MigrateProcessor` component, which is used behind the scene, has an explicit `TestCase` dependency. This cannot be circumvented without extensive overwrites of several migration helper methods._
 
-## [5.7.0] - 2021-03-16
+## [5.7.0](https://github.com/aedart/athenaeum/compare/5.6.0...5.7.0) - 2021-03-16
 
 ### Added
 
@@ -1856,20 +1855,20 @@ Will be removed in next major version (_in audit package_).
 
 * Too many Chrome driver processes started in `BrowserTestCase`, possibly causing a `Connection Refused` error. [#33](https://github.com/aedart/athenaeum/issues/33)
 
-## [5.6.0] - 2021-02-20
+## [5.6.0](https://github.com/aedart/athenaeum/compare/5.5.1...5.6.0) - 2021-02-20
 
 ### Added
 
 * Collections package, with `Summation` and `ItemProcessor` components. [#27](https://github.com/aedart/athenaeum/issues/27)
 * `undot()` method in `Arr` utility.
 
-## [5.5.1] - 2021-02-10
+## [5.5.1](https://github.com/aedart/athenaeum/compare/5.5.0...5.5.1) - 2021-02-10
 
 ### Fixed
 
 * Incorrect teardown order in `BrowserTestCase`
 
-## [5.5.0] - 2021-02-10
+## [5.5.0](https://github.com/aedart/athenaeum/compare/5.4.0...5.5.0) - 2021-02-10
 
 ### Fixed
 
@@ -1884,7 +1883,7 @@ Will be removed in next major version (_in audit package_).
 * Bumped license year, in `LICENSE` files.
 * Minimum required [Orchestra Testbench](https://packagist.org/packages/orchestra/testbench) set to `v6.12.x`.
 
-## [5.4.0] - 2021-01-08
+## [5.4.0](https://github.com/aedart/athenaeum/compare/5.3.5...5.4.0) - 2021-01-08
 
 ### Changed
 
@@ -1894,7 +1893,7 @@ Will be removed in next major version (_in audit package_).
 
 ¹: _This change will implicit ensure that changes to `LoadConfiguration` will be caught by tests and thereby prevent defects that resulted in patches `v5.3.3` to `v5.3.5`._
 
-## [5.3.5] - 2021-01-06
+## [5.3.5](https://github.com/aedart/athenaeum/compare/5.3.4...5.3.5) - 2021-01-06
 
 ### Fixed
 
@@ -1902,26 +1901,26 @@ Will be removed in next major version (_in audit package_).
 
 ¹: _Was in a hurry to fix a "minor" defect, which just caused several other minor defects._
 
-## [5.3.4] - 2021-01-06
+## [5.3.4](https://github.com/aedart/athenaeum/compare/5.3.3...5.3.4) - 2021-01-06
 
 ### Fixed
 
 * `getConfigurationFiles` method still returned `array` instead of specified `Generator`, in `LoadSpecifiedConfiguration` Testing utility.
 
-## [5.3.3] - 2021-01-06
+## [5.3.3](https://github.com/aedart/athenaeum/compare/5.3.2...5.3.3) - 2021-01-06
 
 ### Fixed
 
 * Incorrect return type for `getConfigurationFiles` method, in `LoadSpecifiedConfiguration` Testing utility.
 
-## [5.3.2] - 2020-12-28
+## [5.3.2](https://github.com/aedart/athenaeum/compare/5.3.1...5.3.2) - 2020-12-28
 
 ### Fixed
 
-* Boundary values incorrectly shown when using `toHoursMinutes()` and `toMinutesSeconds()`, in `Duration` utility. 
+* Boundary values incorrectly shown when using `toHoursMinutes()` and `toMinutesSeconds()`, in `Duration` utility.
 E.g. when attempting to convert -2700 seconds to hours and minutes, the `toHoursMinutes()` method return 00:45, instead of -00:45.
 
-## [5.3.1] - 2020-12-28
+## [5.3.1](https://github.com/aedart/athenaeum/compare/5.3.0...5.3.1) - 2020-12-28
 
 ### Fixed
 
@@ -1930,7 +1929,7 @@ E.g. when attempting to convert -2700 seconds to hours and minutes, the `toHours
 
 Both methods failed showing a correct amount, whenever the initial value surpassed 24 hours (_or 60 minutes for `toMinutesSeconds()`_).
 
-## [5.3.0] - 2020-12-27
+## [5.3.0](https://github.com/aedart/athenaeum/compare/5.2.1...5.3.0) - 2020-12-27
 
 ### Added
 
@@ -1943,14 +1942,14 @@ Both methods failed showing a correct amount, whenever the initial value surpass
 * Added leading zero for `Durataion::toHoursMinutes` short format.
 * Disabled `failsIfCacheIsNotLockProvider` test, since botch file and null cache drivers [now support locks](https://github.com/laravel/framework/blob/8.x/CHANGELOG-8.x.md#v8150-2020-11-17).
 
-## [5.2.1] - 2020-11-09
+## [5.2.1](https://github.com/aedart/athenaeum/compare/5.2.0...5.2.1) - 2020-11-09
 
 ### Fixed
 
 * Invalid `$this` reference in `static function`, in `DuskTestHelper`.
 * Call to unknown `makeChromeOptions()` method.
 
-## [5.2.0] - 2020-11-09
+## [5.2.0](https://github.com/aedart/athenaeum/compare/5.1.0...5.2.0) - 2020-11-09
 
 ### Added
 
@@ -1962,7 +1961,7 @@ Both methods failed showing a correct amount, whenever the initial value surpass
 * Switched back to `ChromeOptions::CAPABILITY` (_which is deprecated_), because `ChromeOptions::CAPABILITY_W3C` ignores command line arguments for Chrome Driver, in `DuskTestHelper`.
 * Extracted configuration loader binding into own method / property, in `DuskTestHelper`. This makes it easier to overwrite, when needed.
 
-## [5.1.0] - 2020-10-16
+## [5.1.0](https://github.com/aedart/athenaeum/compare/5.0.2...5.1.0) - 2020-10-16
 
 ### Added
 
@@ -1972,13 +1971,13 @@ Both methods failed showing a correct amount, whenever the initial value surpass
 
 * Changed `LaravelTestHelper`, added `InteractsWithTime` ([Laravel's helper](https://laravel.com/docs/8.x/mocking#interacting-with-time)) and `InteractsWithViews`. [#20](https://github.com/aedart/athenaeum/issues/20).
 
-## [5.0.2] - 2020-10-06
+## [5.0.2](https://github.com/aedart/athenaeum/compare/5.0.1...5.0.2) - 2020-10-06
 
 ### Fixed
 
 * Incorrect code style caused CI failure.
 
-## [5.0.1] - 2020-10-06
+## [5.0.1](https://github.com/aedart/athenaeum/compare/5.0.0...5.0.1) - 2020-10-06
 
 ### Fixed
 
@@ -1986,7 +1985,7 @@ Both methods failed showing a correct amount, whenever the initial value surpass
 * Removed deprecated `CreateAwareOfCommand` reference from `athenaeum` console application.
 * Fixed a few typos.
 
-## [5.0.0] - 2020-10-04
+## [5.0.0](https://github.com/aedart/athenaeum/compare/4.2.1...5.0.0) - 2020-10-04
 
 ### Added
 
@@ -2037,19 +2036,19 @@ Both methods failed showing a correct amount, whenever the initial value surpass
 * Fixed incorrect type declarations in PHPDoc (_throughout various components_).
 * Codeception broken after update (_in codeception version 4.1.x series_).
 
-## [4.2.1] - 2020-07-31
+## [4.2.1](https://github.com/aedart/athenaeum/compare/4.2.0...4.2.1) - 2020-07-31
 
 ### Security
 
 * Bumped minimum required dependencies, due to [security issue / release from Laravel](https://blog.laravel.com/laravel-cookie-security-releases).
 
-## [4.2.0] - 2020-07-05
+## [4.2.0](https://github.com/aedart/athenaeum/compare/4.1.0...4.2.0) - 2020-07-05
 
 ### Added
 
 * Circuits package that offers a `CircuitBreaker`, with a `Manager` (profile-based).
 
-## [4.1.0] - 2020-04-22
+## [4.1.0](https://github.com/aedart/athenaeum/compare/4.0.1...4.1.0) - 2020-04-22
 
 ### Added
 
@@ -2063,14 +2062,13 @@ Both methods failed showing a correct amount, whenever the initial value surpass
 
 * Minimum required Laravel packages version set to version `^7.7`
 
-
-## [4.0.1] - 2020-04-15
+## [4.0.1](https://github.com/aedart/athenaeum/compare/v4.0...4.0.1) - 2020-04-15
 
 ### Fixed
 
 * Broken interdependencies in all packages. Removed version `v4.0` from packagist.org to prevent conflicts.
 
-## [4.0.0] - 2020-04-15 [YANKED]
+## [4.0.0](https://github.com/aedart/athenaeum/compare/3.1.0...v4.0) - 2020-04-15 [YANKED]
 
 ### Added
 
@@ -2165,19 +2163,19 @@ It will high-jack the `app` binding, which will cause your application to behave
   This caused strange behaviour, when attempting to overwrite an already set option.
 * Http Client `Manager` does not use default profile name from configuration, it always returns "default", when no profile name given.
 
-## [3.1.0] - 2020-01-01
+## [3.1.0](https://github.com/aedart/athenaeum/compare/3.0.1...3.1.0) - 2020-01-01
 
 ### Changed
 
 * Updated license
 
-## [3.0.1] - 2019-09-29
+## [3.0.1](https://github.com/aedart/athenaeum/compare/3.0.0...3.0.1) - 2019-09-29
 
 ### Fixed
 
 * `LogicalException` thrown during travis build (_tests only_), caused by `PhpRedisConnector`. Changed test to use `predis` as default laravel redis connection.
 
-## [3.0.0] - 2019-09-29
+## [3.0.0](https://github.com/aedart/athenaeum/compare/2.3.0...3.0.0) - 2019-09-29
 
 ### Changed
 
@@ -2193,13 +2191,13 @@ It will high-jack the `app` binding, which will cause your application to behave
 
 * Removed custom `JsonException` (_deprecated_), in `Json` utility. Now defaults to php's native [`JsonException`](https://www.php.net/manual/en/class.jsonexception.php).
 
-## [2.3.0] - 2019-07-28
+## [2.3.0](https://github.com/aedart/athenaeum/compare/2.2.0...2.3.0) - 2019-07-28
 
 ### Changed
 
 * Now supporting Symfony Console version 4.3.x, [#2](https://github.com/aedart/athenaeum/issues/2)
 
-## [2.2.0] - 2019-05-05
+## [2.2.0](https://github.com/aedart/athenaeum/compare/2.1.0...2.2.0) - 2019-05-05
 
 ### Added
 
@@ -2209,13 +2207,13 @@ It will high-jack the `app` binding, which will cause your application to behave
 
 * Upgraded to codeception `v3.0.x` (_dev dependency_) and replaced deprecated assertions.
 
-## [2.1.0] - 2019-04-14
+## [2.1.0](https://github.com/aedart/athenaeum/compare/2.0.0...2.1.0) - 2019-04-14
 
 ### Changed
 
 * Simplified the bitmask operation for the `\Aedart\Utils\Json`.
 
-## [2.0.0] - 2019-02-28
+## [2.0.0](https://github.com/aedart/athenaeum/compare/1.0.0...2.0.0) - 2019-02-28
 
 ### Changed
 
@@ -2230,211 +2228,6 @@ It will high-jack the `app` binding, which will cause your application to behave
 * Deprecated `\Aedart\Contracts\Utils\Exceptions\JsonEncodingException`, will be removed in next major version
 * Deprecated `Aedart\Utils\Exceptions\JsonEncoding`. Use native [`JsonException`](http://php.net/manual/en/class.jsonexception.php) instead
 
-## [1.0.0] - 2018-11-10
+## [1.0.0](https://github.com/aedart/athenaeum/releases/tag/1.0.0) - 2018-11-10
 
 * Please review commits on [GitHub](https://github.com/aedart/athenaeum/commits/master)
-
-[Unreleased]: https://github.com/aedart/athenaeum/compare/10.27.0...HEAD
-[10.27.0]: https://github.com/aedart/athenaeum/compare/10.26.0...10.27.0
-[10.26.0]: https://github.com/aedart/athenaeum/compare/10.25.0...10.26.0
-[10.25.0]: https://github.com/aedart/athenaeum/compare/10.24.0...10.25.0
-[10.24.0]: https://github.com/aedart/athenaeum/compare/10.23.0...10.24.0
-[10.23.0]: https://github.com/aedart/athenaeum/compare/10.22.0...10.23.0
-[10.22.0]: https://github.com/aedart/athenaeum/compare/10.21.0...10.22.0
-[10.21.0]: https://github.com/aedart/athenaeum/compare/10.20.0...10.21.0
-[10.20.0]: https://github.com/aedart/athenaeum/compare/10.19.0...10.20.0
-[10.19.0]: https://github.com/aedart/athenaeum/compare/10.18.0...10.19.0
-[10.18.0]: https://github.com/aedart/athenaeum/compare/10.17.0...10.18.0
-[10.17.0]: https://github.com/aedart/athenaeum/compare/10.16.1...10.17.0
-[10.16.1]: https://github.com/aedart/athenaeum/compare/10.16.0...10.16.1
-[10.16.0]: https://github.com/aedart/athenaeum/compare/10.15.0...10.16.0
-[10.15.0]: https://github.com/aedart/athenaeum/compare/10.14.0...10.15.0
-[10.14.0]: https://github.com/aedart/athenaeum/compare/10.13.0...10.14.0
-[10.13.0]: https://github.com/aedart/athenaeum/compare/10.12.0...10.13.0
-[10.12.0]: https://github.com/aedart/athenaeum/compare/10.11.0...10.12.0
-[10.11.0]: https://github.com/aedart/athenaeum/compare/10.10.0...10.11.0
-[10.10.0]: https://github.com/aedart/athenaeum/compare/10.9.0...10.10.0
-[10.9.0]: https://github.com/aedart/athenaeum/compare/10.8.0...10.9.0
-[10.8.0]: https://github.com/aedart/athenaeum/compare/10.7.0...10.8.0
-[10.7.0]: https://github.com/aedart/athenaeum/compare/10.6.0...10.7.0
-[10.6.0]: https://github.com/aedart/athenaeum/compare/10.5.0...10.6.0
-[10.5.0]: https://github.com/aedart/athenaeum/compare/10.4.0...10.5.0
-[10.4.0]: https://github.com/aedart/athenaeum/compare/10.3.0...10.4.0
-[10.3.0]: https://github.com/aedart/athenaeum/compare/10.2.0...10.3.0
-[10.2.0]: https://github.com/aedart/athenaeum/compare/10.1.0...10.2.0
-[10.1.0]: https://github.com/aedart/athenaeum/compare/10.0.0...10.1.0
-[10.0.0]: https://github.com/aedart/athenaeum/compare/9.25.1...10.0.0
-[9.25.1]: https://github.com/aedart/athenaeum/compare/9.25.0...9.25.1
-[9.25.0]: https://github.com/aedart/athenaeum/compare/9.24.0...9.25.0
-[9.24.0]: https://github.com/aedart/athenaeum/compare/9.23.0...9.24.0
-[9.23.0]: https://github.com/aedart/athenaeum/compare/9.22.0...9.23.0
-[9.22.0]: https://github.com/aedart/athenaeum/compare/9.21.0...9.22.0
-[9.21.0]: https://github.com/aedart/athenaeum/compare/9.20.0...9.21.0
-[9.20.0]: https://github.com/aedart/athenaeum/compare/9.19.0...9.20.0
-[9.19.0]: https://github.com/aedart/athenaeum/compare/9.18.0...9.19.0
-[9.18.0]: https://github.com/aedart/athenaeum/compare/9.17.0...9.18.0
-[9.17.0]: https://github.com/aedart/athenaeum/compare/9.16.0...9.17.0
-[9.16.0]: https://github.com/aedart/athenaeum/compare/9.15.0...9.16.0
-[9.15.0]: https://github.com/aedart/athenaeum/compare/9.14.0...9.15.0
-[9.14.0]: https://github.com/aedart/athenaeum/compare/9.13.0...9.14.0
-[9.13.0]: https://github.com/aedart/athenaeum/compare/9.12.0...9.13.0
-[9.12.0]: https://github.com/aedart/athenaeum/compare/9.11.0...9.12.0
-[9.11.0]: https://github.com/aedart/athenaeum/compare/9.10.0...9.11.0
-[9.10.0]: https://github.com/aedart/athenaeum/compare/9.9.0...9.10.0
-[9.9.0]: https://github.com/aedart/athenaeum/compare/9.8.0...9.9.0
-[9.8.0]: https://github.com/aedart/athenaeum/compare/9.7.0...9.8.0
-[9.7.0]: https://github.com/aedart/athenaeum/compare/9.6.0...9.7.0
-[9.6.0]: https://github.com/aedart/athenaeum/compare/9.5.0...9.6.0
-[9.5.0]: https://github.com/aedart/athenaeum/compare/9.4.0...9.5.0
-[9.4.0]: https://github.com/aedart/athenaeum/compare/9.3.0...9.4.0
-[9.3.0]: https://github.com/aedart/athenaeum/compare/9.2.0...9.3.0
-[9.2.0]: https://github.com/aedart/athenaeum/compare/9.1.0...9.2.0
-[9.1.0]: https://github.com/aedart/athenaeum/compare/9.0.0...9.1.0
-[9.0.0]: https://github.com/aedart/athenaeum/compare/8.22.0...9.0.0
-[8.22.0]: https://github.com/aedart/athenaeum/compare/8.21.0...8.22.0
-[8.21.0]: https://github.com/aedart/athenaeum/compare/8.20.0...8.21.0
-[8.20.0]: https://github.com/aedart/athenaeum/compare/8.19.0...8.20.0
-[8.19.0]: https://github.com/aedart/athenaeum/compare/8.18.0...8.19.0
-[8.18.0]: https://github.com/aedart/athenaeum/compare/8.17.0...8.18.0
-[8.17.0]: https://github.com/aedart/athenaeum/compare/8.16.0...8.17.0
-[8.16.0]: https://github.com/aedart/athenaeum/compare/8.15.0...8.16.0
-[8.15.0]: https://github.com/aedart/athenaeum/compare/8.14.0...8.15.0
-[8.14.0]: https://github.com/aedart/athenaeum/compare/8.13.0...8.14.0
-[8.13.0]: https://github.com/aedart/athenaeum/compare/8.12.0...8.13.0
-[8.12.0]: https://github.com/aedart/athenaeum/compare/8.11.0...8.12.0
-[8.11.0]: https://github.com/aedart/athenaeum/compare/8.10.0...8.11.0
-[8.10.0]: https://github.com/aedart/athenaeum/compare/8.9.0...8.10.0
-[8.9.0]: https://github.com/aedart/athenaeum/compare/8.8.0...8.9.0
-[8.8.0]: https://github.com/aedart/athenaeum/compare/8.7.0...8.8.0
-[8.7.0]: https://github.com/aedart/athenaeum/compare/8.6.0...8.7.0
-[8.6.0]: https://github.com/aedart/athenaeum/compare/8.5.0...8.6.0
-[8.5.0]: https://github.com/aedart/athenaeum/compare/8.4.0...8.5.0
-[8.4.0]: https://github.com/aedart/athenaeum/compare/8.3.0...8.4.0
-[8.3.0]: https://github.com/aedart/athenaeum/compare/8.2.0...8.3.0
-[8.2.0]: https://github.com/aedart/athenaeum/compare/8.1.0...8.2.0
-[8.1.0]: https://github.com/aedart/athenaeum/compare/8.0.0...8.1.0
-[8.0.0]: https://github.com/aedart/athenaeum/compare/7.33.0...8.0.0
-[7.33.0]: https://github.com/aedart/athenaeum/compare/7.32.0...7.33.0
-[7.32.0]: https://github.com/aedart/athenaeum/compare/7.31.0...7.32.0
-[7.31.0]: https://github.com/aedart/athenaeum/compare/7.30.1...7.31.0
-[7.30.1]: https://github.com/aedart/athenaeum/compare/7.30.0...7.30.1
-[7.30.0]: https://github.com/aedart/athenaeum/compare/7.29.0...7.30.0
-[7.29.0]: https://github.com/aedart/athenaeum/compare/7.28.0...7.29.0
-[7.28.0]: https://github.com/aedart/athenaeum/compare/7.27.0...7.28.0
-[7.27.0]: https://github.com/aedart/athenaeum/compare/7.26.0...7.27.0
-[7.26.0]: https://github.com/aedart/athenaeum/compare/7.25.0...7.26.0
-[7.25.0]: https://github.com/aedart/athenaeum/compare/7.24.0...7.25.0
-[7.24.0]: https://github.com/aedart/athenaeum/compare/7.23.0...7.24.0
-[7.23.0]: https://github.com/aedart/athenaeum/compare/7.22.1...7.23.0
-[7.22.1]: https://github.com/aedart/athenaeum/compare/7.22.0...7.22.1
-[7.22.0]: https://github.com/aedart/athenaeum/compare/7.21.0...7.22.0
-[7.21.0]: https://github.com/aedart/athenaeum/compare/7.20.0...7.21.0
-[7.20.0]: https://github.com/aedart/athenaeum/compare/7.19.0...7.20.0
-[7.19.0]: https://github.com/aedart/athenaeum/compare/7.18.1...7.19.0
-[7.18.1]: https://github.com/aedart/athenaeum/compare/7.18.0...7.18.1
-[7.18.0]: https://github.com/aedart/athenaeum/compare/7.17.0...7.18.0
-[7.17.0]: https://github.com/aedart/athenaeum/compare/7.16.0...7.17.0
-[7.16.0]: https://github.com/aedart/athenaeum/compare/7.15.0...7.16.0
-[7.15.0]: https://github.com/aedart/athenaeum/compare/7.14.0...7.15.0
-[7.14.0]: https://github.com/aedart/athenaeum/compare/7.13.0...7.14.0
-[7.13.0]: https://github.com/aedart/athenaeum/compare/7.12.0...7.13.0
-[7.12.0]: https://github.com/aedart/athenaeum/compare/7.11.3...7.12.0
-[7.11.3]: https://github.com/aedart/athenaeum/compare/7.11.2...7.11.3
-[7.11.2]: https://github.com/aedart/athenaeum/compare/7.11.1...7.11.2
-[7.11.1]: https://github.com/aedart/athenaeum/compare/7.11.0...7.11.1
-[7.11.0]: https://github.com/aedart/athenaeum/compare/7.10.1...7.11.0
-[7.10.1]: https://github.com/aedart/athenaeum/compare/7.10.0...7.10.1
-[7.10.0]: https://github.com/aedart/athenaeum/compare/7.9.1...7.10.0
-[7.9.1]: https://github.com/aedart/athenaeum/compare/7.9.0...7.9.1
-[7.9.0]: https://github.com/aedart/athenaeum/compare/7.8.0...7.9.0
-[7.8.0]: https://github.com/aedart/athenaeum/compare/7.7.2...7.8.0
-[7.7.2]: https://github.com/aedart/athenaeum/compare/7.7.1...7.7.2
-[7.7.1]: https://github.com/aedart/athenaeum/compare/7.7.0...7.7.1
-[7.7.0]: https://github.com/aedart/athenaeum/compare/7.6.0...7.7.0
-[7.6.0]: https://github.com/aedart/athenaeum/compare/7.5.0...7.6.0
-[7.5.0]: https://github.com/aedart/athenaeum/compare/7.4.0...7.5.0
-[7.4.0]: https://github.com/aedart/athenaeum/compare/7.3.0...7.4.0
-[7.3.0]: https://github.com/aedart/athenaeum/compare/7.2.0...7.3.0
-[7.2.0]: https://github.com/aedart/athenaeum/compare/7.1.0...7.2.0
-[7.1.0]: https://github.com/aedart/athenaeum/compare/7.0.1...7.1.0
-[7.0.1]: https://github.com/aedart/athenaeum/compare/7.0.0...7.0.1
-[7.0.0]: https://github.com/aedart/athenaeum/compare/7.0.0-alpha.1...7.0.0
-[7.0.0-alpha.1]: https://github.com/aedart/athenaeum/compare/7.0.0-alpha...7.0.0-alpha.1
-[7.0.0-alpha]: https://github.com/aedart/athenaeum/compare/6.8.1...7.0.0-alpha
-[6.8.1]: https://github.com/aedart/athenaeum/compare/6.8.0...6.8.1
-[6.8.0]: https://github.com/aedart/athenaeum/compare/6.7.0...6.8.0
-[6.7.0]: https://github.com/aedart/athenaeum/compare/6.6.0...6.7.0
-[6.6.0]: https://github.com/aedart/athenaeum/compare/6.5.2...6.6.0
-[6.5.2]: https://github.com/aedart/athenaeum/compare/6.5.1...6.5.2
-[6.5.1]: https://github.com/aedart/athenaeum/compare/6.5.0...6.5.1
-[6.5.0]: https://github.com/aedart/athenaeum/compare/6.4.0...6.5.0
-[6.4.0]: https://github.com/aedart/athenaeum/compare/6.3.0...6.4.0
-[6.3.0]: https://github.com/aedart/athenaeum/compare/6.2.1...6.3.0
-[6.2.1]: https://github.com/aedart/athenaeum/compare/6.2.0...6.2.1
-[6.2.0]: https://github.com/aedart/athenaeum/compare/6.1.1...6.2.0
-[6.1.1]: https://github.com/aedart/athenaeum/compare/6.1.0...6.1.1
-[6.1.0]: https://github.com/aedart/athenaeum/compare/6.0.2...6.1.0
-[6.0.2]: https://github.com/aedart/athenaeum/compare/6.0.1...6.0.2
-[6.0.1]: https://github.com/aedart/athenaeum/compare/6.0.0...6.0.1
-[6.0.0]: https://github.com/aedart/athenaeum/compare/5.27.0...6.0.0
-[5.27.0]: https://github.com/aedart/athenaeum/compare/5.26.0...5.27.0
-[5.26.0]: https://github.com/aedart/athenaeum/compare/5.25.0...5.26.0
-[5.25.0]: https://github.com/aedart/athenaeum/compare/5.24.2...5.25.0
-[5.24.2]: https://github.com/aedart/athenaeum/compare/5.24.1...5.24.2
-[5.24.1]: https://github.com/aedart/athenaeum/compare/5.24.0...5.24.1
-[5.24.0]: https://github.com/aedart/athenaeum/compare/5.23.0...5.24.0
-[5.23.0]: https://github.com/aedart/athenaeum/compare/5.22.4...5.23.0
-[5.22.4]: https://github.com/aedart/athenaeum/compare/5.22.3...5.22.4
-[5.22.3]: https://github.com/aedart/athenaeum/compare/5.22.2...5.22.3
-[5.22.2]: https://github.com/aedart/athenaeum/compare/5.22.1...5.22.2
-[5.22.1]: https://github.com/aedart/athenaeum/compare/5.22.0...5.22.1
-[5.22.0]: https://github.com/aedart/athenaeum/compare/5.21.0...5.22.0
-[5.21.0]: https://github.com/aedart/athenaeum/compare/5.20.0...5.21.0
-[5.20.0]: https://github.com/aedart/athenaeum/compare/5.19.0...5.20.0
-[5.19.0]: https://github.com/aedart/athenaeum/compare/5.18.1...5.19.0
-[5.18.1]: https://github.com/aedart/athenaeum/compare/5.18.0...5.18.1
-[5.18.0]: https://github.com/aedart/athenaeum/compare/5.17.0...5.18.0
-[5.17.0]: https://github.com/aedart/athenaeum/compare/5.16.0...5.17.0
-[5.16.0]: https://github.com/aedart/athenaeum/compare/5.15.0...5.16.0
-[5.15.0]: https://github.com/aedart/athenaeum/compare/5.14.1...5.15.0
-[5.14.1]: https://github.com/aedart/athenaeum/compare/5.14.0...5.14.1
-[5.14.0]: https://github.com/aedart/athenaeum/compare/5.13.2...5.14.0
-[5.13.2]: https://github.com/aedart/athenaeum/compare/5.13.1...5.13.2
-[5.13.1]: https://github.com/aedart/athenaeum/compare/5.13.0...5.13.1
-[5.13.0]: https://github.com/aedart/athenaeum/compare/5.12.0...5.13.0
-[5.12.0]: https://github.com/aedart/athenaeum/compare/5.11.0...5.12.0
-[5.11.0]: https://github.com/aedart/athenaeum/compare/5.10.1...5.11.0
-[5.10.1]: https://github.com/aedart/athenaeum/compare/5.10.0...5.10.1
-[5.10.0]: https://github.com/aedart/athenaeum/compare/5.9.0...5.10.0
-[5.9.0]: https://github.com/aedart/athenaeum/compare/5.8.0...5.9.0
-[5.8.0]: https://github.com/aedart/athenaeum/compare/5.7.0...5.8.0
-[5.7.0]: https://github.com/aedart/athenaeum/compare/5.6.0...5.7.0
-[5.6.0]: https://github.com/aedart/athenaeum/compare/5.5.1...5.6.0
-[5.5.1]: https://github.com/aedart/athenaeum/compare/5.5.0...5.5.1
-[5.5.0]: https://github.com/aedart/athenaeum/compare/5.4.0...5.5.0
-[5.4.0]: https://github.com/aedart/athenaeum/compare/5.3.5...5.4.0
-[5.3.5]: https://github.com/aedart/athenaeum/compare/5.3.4...5.3.5
-[5.3.4]: https://github.com/aedart/athenaeum/compare/5.3.3...5.3.4
-[5.3.3]: https://github.com/aedart/athenaeum/compare/5.3.2...5.3.3
-[5.3.2]: https://github.com/aedart/athenaeum/compare/5.3.1...5.3.2
-[5.3.1]: https://github.com/aedart/athenaeum/compare/5.3.0...5.3.1
-[5.3.0]: https://github.com/aedart/athenaeum/compare/5.2.1...5.3.0
-[5.2.1]: https://github.com/aedart/athenaeum/compare/5.2.0...5.2.1
-[5.2.0]: https://github.com/aedart/athenaeum/compare/5.1.0...5.2.0
-[5.1.0]: https://github.com/aedart/athenaeum/compare/5.0.2...5.1.0
-[5.0.2]: https://github.com/aedart/athenaeum/compare/5.0.1...5.0.2
-[5.0.1]: https://github.com/aedart/athenaeum/compare/5.0.0...5.0.1
-[5.0.0]: https://github.com/aedart/athenaeum/compare/4.2.1...5.0.0
-[4.2.1]: https://github.com/aedart/athenaeum/compare/4.2.0...4.2.1
-[4.2.0]: https://github.com/aedart/athenaeum/compare/4.1.0...4.2.0
-[4.1.0]: https://github.com/aedart/athenaeum/compare/4.0.1...4.1.0
-[4.0.1]: https://github.com/aedart/athenaeum/compare/v4.0...4.0.1
-[4.0.0]: https://github.com/aedart/athenaeum/compare/3.1.0...v4.0
-[3.1.0]: https://github.com/aedart/athenaeum/compare/3.0.1...3.1.0
-[3.0.1]: https://github.com/aedart/athenaeum/compare/3.0.0...3.0.1
-[3.0.0]: https://github.com/aedart/athenaeum/compare/2.3.0...3.0.0
-[2.3.0]: https://github.com/aedart/athenaeum/compare/2.2.0...2.3.0
-[2.2.0]: https://github.com/aedart/athenaeum/compare/2.1.0...2.2.0
-[2.1.0]: https://github.com/aedart/athenaeum/compare/2.0.0...2.1.0
-[2.0.0]: https://github.com/aedart/athenaeum/compare/1.0.0...2.0.0
-[1.0.0]: https://github.com/aedart/athenaeum/releases/tag/1.0.0
