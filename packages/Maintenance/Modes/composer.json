@@ -16,8 +16,8 @@
     "type": "library",
     "require": {
         "php": "^8.4",
-        "aedart/athenaeum-contracts": "^10.28",
-        "aedart/athenaeum-support": "^10.28"
+        "aedart/athenaeum-contracts": "^10.29",
+        "aedart/athenaeum-support": "^10.29"
     },
     "autoload": {
         "psr-4": {

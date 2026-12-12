@@ -17,7 +17,7 @@
     "type": "library",
     "require": {
         "php": "^8.4",
-        "aedart/athenaeum-support": "^10.28",
+        "aedart/athenaeum-support": "^10.29",
         "illuminate/translation": "^v13.46.0",
         "symfony/finder": "^v8.2.0"
     },

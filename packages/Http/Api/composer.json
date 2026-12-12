@@ -18,11 +18,11 @@
     "type": "library",
     "require": {
         "php": "^8.4",
-        "aedart/athenaeum-contracts": "^10.28",
-        "aedart/athenaeum-etags": "^10.28",
-        "aedart/athenaeum-streams": "^10.28",
-        "aedart/athenaeum-support": "^10.28",
-        "aedart/athenaeum-validation": "^10.28",
+        "aedart/athenaeum-contracts": "^10.29",
+        "aedart/athenaeum-etags": "^10.29",
+        "aedart/athenaeum-streams": "^10.29",
+        "aedart/athenaeum-support": "^10.29",
+        "aedart/athenaeum-validation": "^10.29",
         "illuminate/http": "^v13.46.0",
         "shrikeh/teapot": "^3.0.0"
     },

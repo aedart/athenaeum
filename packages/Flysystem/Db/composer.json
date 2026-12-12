@@ -19,9 +19,9 @@
     "type": "library",
     "require": {
         "php": "^8.4",
-        "aedart/athenaeum-container": "^10.28",
-        "aedart/athenaeum-database": "^10.28",
-        "aedart/athenaeum-streams": "^10.28",
+        "aedart/athenaeum-container": "^10.29",
+        "aedart/athenaeum-database": "^10.29",
+        "aedart/athenaeum-streams": "^10.29",
         "illuminate/console": "^v13.46.0",
         "league/flysystem": "^3.36.0"
     },

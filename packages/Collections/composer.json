@@ -17,10 +17,10 @@
     "type": "library",
     "require": {
         "php": "^8.4",
-        "aedart/athenaeum-container": "^10.28",
-        "aedart/athenaeum-contracts": "^10.28",
-        "aedart/athenaeum-support": "^10.28",
-        "aedart/athenaeum-utils": "^10.28",
+        "aedart/athenaeum-container": "^10.29",
+        "aedart/athenaeum-contracts": "^10.29",
+        "aedart/athenaeum-support": "^10.29",
+        "aedart/athenaeum-utils": "^10.29",
         "illuminate/collections": "^v13.46.0"
     },
     "autoload": {
