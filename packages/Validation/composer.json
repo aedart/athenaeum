@@ -19,7 +19,7 @@
         "aedart/athenaeum-contracts": "^10.28",
         "aedart/athenaeum-support": "^10.28",
         "aedart/athenaeum-utils": "^10.28",
-        "illuminate/validation": "^v13.45.0"
+        "illuminate/validation": "^v13.46.0"
     },
     "autoload": {
         "psr-4": {

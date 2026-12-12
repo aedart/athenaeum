@@ -18,7 +18,7 @@
     "require": {
         "php": "^8.4",
         "aedart/athenaeum-support": "^10.28",
-        "illuminate/translation": "^v13.45.0",
+        "illuminate/translation": "^v13.46.0",
         "symfony/finder": "^v8.2.0"
     },
     "autoload": {

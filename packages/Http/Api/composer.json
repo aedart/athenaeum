@@ -23,7 +23,7 @@
         "aedart/athenaeum-streams": "^10.28",
         "aedart/athenaeum-support": "^10.28",
         "aedart/athenaeum-validation": "^10.28",
-        "illuminate/http": "^v13.45.0",
+        "illuminate/http": "^v13.46.0",
         "shrikeh/teapot": "^3.0.0"
     },
     "autoload": {

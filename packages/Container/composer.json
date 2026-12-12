@@ -20,7 +20,7 @@
         "php": "^8.4",
         "aedart/athenaeum-contracts": "^10.28",
         "aedart/athenaeum-support": "^10.28",
-        "illuminate/container": "^v13.45.0"
+        "illuminate/container": "^v13.46.0"
     },
     "autoload": {
         "psr-4": {
