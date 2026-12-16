@@ -149,6 +149,7 @@
         "docs:dev": "npm run docs:dev --ansi"
     },
     "config": {
+        "preferred-install": "dist",
         "sort-packages": true,
         "allow-plugins": {
             "bamarni/composer-bin-plugin": true
