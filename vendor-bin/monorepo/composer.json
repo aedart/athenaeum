@@ -2,5 +2,17 @@
     "require": {
         "symplify/monorepo-builder": "^12.7.2",
         "symfony/console": "^v8.2.1"
+    },
+    "config": {
+        "preferred-install": "dist",
+        "sort-packages": true,
+        "policy": {
+            "cooldown": {
+                "period": "3 days"
+            },
+            "abandoned": {
+                "audit": "report"
+            }
+        }
     }
 }

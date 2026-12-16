@@ -7,8 +7,18 @@
         "symplify/config-transformer": "^12.5.1"
     },
     "config": {
+        "preferred-install": "dist",
+        "sort-packages": true,
         "allow-plugins": {
             "dealerdirect/phpcodesniffer-composer-installer": true
+        },
+        "policy": {
+            "cooldown": {
+                "period": "3 days"
+            },
+            "abandoned": {
+                "audit": "report"
+            }
         }
     }
 }
