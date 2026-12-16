@@ -10,6 +10,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 
 * (Re)changed the PHPDoc for `BaseRelationReference` and `RelationReference`, due to difficulties with projects that rely on Psalm.
+ 
+### Security
+
+* Added `dist` as "preferred install" in the root `composer.json`. 
+* Added dependencies cooldown period policy in "vendor bin" composer files.
 
 ## [10.28.0](https://github.com/aedart/athenaeum/compare/10.27.0...10.28.0) - 2026-12-12
 
