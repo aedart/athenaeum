@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased](https://github.com/aedart/athenaeum/compare/10.27.0...HEAD)
 
+### Changed
+
+* (Re)changed the PHPDoc for `BaseRelationReference` and `RelationReference`, due to difficulties with projects that rely on Psalm.
+
 ## [10.28.0](https://github.com/aedart/athenaeum/compare/10.27.0...10.28.0) - 2026-12-12
 
 ### Changed
