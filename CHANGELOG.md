@@ -15,6 +15,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 * Added `dist` as "preferred install" in the root `composer.json`. 
 * Added dependencies cooldown period policy in "vendor bin" composer files.
+* Min required predis dependency set to `^3.8.1` (_version 2.x series still supported for this major, but discouraged to use!_). [#284](https://github.com/aedart/athenaeum/issues/284)
 
 ## [10.28.0](https://github.com/aedart/athenaeum/compare/10.27.0...10.28.0) - 2026-12-12
 
