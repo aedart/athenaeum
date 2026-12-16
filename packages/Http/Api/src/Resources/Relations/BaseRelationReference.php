@@ -16,11 +16,11 @@ use Illuminate\Http\Request;
 /**
  * Base Relation Reference
  *
- * @template M of Model
- * @template C of Collection<array-key, M>
+ * @template P of Model Parent model that contains relation
+ * @template L of Model|Collection Loaded relation
  * @template R of Request
  *
- * @implements RelationReference<M, C, R>
+ * @implements RelationReference<P, L, R>
  *
  * @see RelationReference
  *
@@ -46,7 +46,7 @@ abstract class BaseRelationReference implements RelationReference
     /**
      * Callback to be applied on loaded relation
      *
-     * @var callable(Model|Collection $relation, static $relationReference): mixed|null
+     * @var callable|null
      */
     protected $whenLoadedCallback = null;
 
@@ -61,7 +61,7 @@ abstract class BaseRelationReference implements RelationReference
      * Returns the Api Resource's assigned Eloquent model,
      * that contains the target relation
      *
-     * @var Model|null
+     * @var P|null
      */
     protected Model|null $model = null;
 
@@ -158,7 +158,10 @@ abstract class BaseRelationReference implements RelationReference
             return $this->model;
         }
 
-        return $this->model = $this->getApiResource()->resource;
+        /** @var P|null $resource */
+        $resource = $this->getApiResource()->resource;
+
+        return $this->model = $resource;
     }
 
     /**
@@ -167,7 +170,7 @@ abstract class BaseRelationReference implements RelationReference
      * When none is given, then {@see getModel()} will default
      * to API resource's assigned eloquent model
      *
-     * @param Model $model
+     * @param P $model
      *
      * @return self
      */
@@ -190,7 +193,10 @@ abstract class BaseRelationReference implements RelationReference
             return null;
         }
 
-        return $this->loadNestedRelation($parent, $relation);
+        /** @var L|null $nested */
+        $nested = $this->loadNestedRelation($parent, $relation);
+
+        return $nested;
     }
 
     /**
@@ -215,6 +221,7 @@ abstract class BaseRelationReference implements RelationReference
      */
     public function asSingleModel(): static
     {
+        /** @psalm-suppress InvalidArgument L is assumed to be a single model */
         return $this->whenLoaded([$this, 'formatSingleLoadedModel']);
     }
 
@@ -228,6 +235,7 @@ abstract class BaseRelationReference implements RelationReference
      */
     public function asMultipleModels(): static
     {
+        /** @psalm-suppress InvalidArgument L is assumed to be a collection */
         return $this->whenLoaded([$this, 'formatMultipleLoadedModels']);
     }
 
@@ -235,7 +243,7 @@ abstract class BaseRelationReference implements RelationReference
      * Formats a single relation model as this reference's value
      *
      * @param  Model  $related
-     * @param  static  $relationReference
+     * @param  BaseRelationReference  $relationReference
      *
      * @return mixed Formatted reference value
      *
@@ -271,8 +279,8 @@ abstract class BaseRelationReference implements RelationReference
     /**
      * Formats a multiple related model as this reference's value
      *
-     * @param  Collection<array-key, Model>  $related
-     * @param  static  $relationReference
+     * @param  Collection  $related
+     * @param  BaseRelationReference  $relationReference
      *
      * @return array List of reference values, one for each related model
      */
@@ -290,7 +298,7 @@ abstract class BaseRelationReference implements RelationReference
     /**
      * Invokes the "when loaded" callback on given relation
      *
-     * @param  Model|Collection  $loadedRelation
+     * @param L $loadedRelation
      *
      * @return mixed
      *
@@ -360,7 +368,7 @@ abstract class BaseRelationReference implements RelationReference
      * @param  Model  $parent
      * @param  string  $relation Name of relation to load
      *
-     * @return Model|Collection<array-key, Model>|null
+     * @return Model|Collection|null
      */
     protected function loadNestedRelation(Model $parent, string $relation)
     {

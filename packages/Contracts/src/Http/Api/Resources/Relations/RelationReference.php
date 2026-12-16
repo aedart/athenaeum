@@ -7,8 +7,8 @@ use Aedart\Contracts\Http\Api\Resources\Relations\Exceptions\RelationReferenceEx
 /**
  * Relation Reference
  *
- * @template M of \Illuminate\Database\Eloquent\Model
- * @template C of \Illuminate\Database\Eloquent\Collection<array-key, M>
+ * @template P of \Illuminate\Database\Eloquent\Model Parent model that contains relation
+ * @template L of \Illuminate\Database\Eloquent\Model|\Illuminate\Database\Eloquent\Collection Loaded relation
  * @template R of \Illuminate\Http\Request
  *
  * @author Alin Eugen Deac <aedart@gmail.com>
@@ -31,7 +31,7 @@ interface RelationReference
     /**
      * Set callback that formats the loaded relation
      *
-     * @param  callable(M|C $relation, static $relationReference): mixed  $callback
+     * @param  callable(L $relation, static $relationReference): mixed  $callback
      *                             The eager-loaded relation model or collection is given
      *                             as callback argument, along with this relation reference.
      *                             The callback MUST return some kind of value. Null is a
@@ -89,7 +89,7 @@ interface RelationReference
      * Returns the Api Resource's assigned Eloquent model,
      * that contains the target relation
      *
-     * @return M|null
+     * @return P|null
      */
     public function getModel();
 
@@ -97,7 +97,7 @@ interface RelationReference
      * Returns related model or collection of models,
      * if the relation was eager loaded
      *
-     * @return M|C|null
+     * @return L|null
      */
     public function getEagerLoadedRelation();
 
