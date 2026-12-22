@@ -27,7 +27,7 @@ interface RecordData
     /**
      * Returns audit trail entry message
      *
-     * @return array|null
+     * @return string|null
      */
     public function message(): string|null;
 }
