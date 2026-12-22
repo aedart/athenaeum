@@ -18,7 +18,7 @@
     "type": "library",
     "require": {
         "php": "^8.4",
-        "aedart/athenaeum-support": "^10.29",
+        "aedart/athenaeum-support": "^10.30",
         "illuminate/events": "^v13.48.0"
     },
     "autoload": {

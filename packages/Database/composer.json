@@ -17,9 +17,9 @@
     "type": "library",
     "require": {
         "php": "^8.4",
-        "aedart/athenaeum-contracts": "^10.29",
-        "aedart/athenaeum-support": "^10.29",
-        "aedart/athenaeum-utils": "^10.29",
+        "aedart/athenaeum-contracts": "^10.30",
+        "aedart/athenaeum-support": "^10.30",
+        "aedart/athenaeum-utils": "^10.30",
         "illuminate/database": "^v13.48.0"
     },
     "autoload": {
