@@ -27,14 +27,14 @@
         "aedart/athenaeum-service": "^10.29",
         "aedart/athenaeum-support": "^10.29",
         "aedart/athenaeum-utils": "^10.29",
-        "illuminate/cache": "^v13.46.0",
-        "illuminate/filesystem": "^v13.46.0",
+        "illuminate/cache": "^v13.48.0",
+        "illuminate/filesystem": "^v13.48.0",
         "psr/log": "^3.0.2",
-        "symfony/console": "^v8.2.0",
+        "symfony/console": "^v8.2.2",
         "vlucas/phpdotenv": "^5.8.1"
     },
     "require-dev": {
-        "symfony/var-dumper": "^v8.2.0"
+        "symfony/var-dumper": "^v8.2.1"
     },
     "autoload": {
         "psr-4": {

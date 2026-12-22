@@ -1,7 +1,7 @@
 {
     "require": {
         "symplify/monorepo-builder": "^12.7.2",
-        "symfony/console": "^v8.2.1"
+        "symfony/console": "^v8.2.2"
     },
     "config": {
         "preferred-install": "dist",

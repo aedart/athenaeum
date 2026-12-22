@@ -26,13 +26,13 @@
         "aedart/athenaeum-contracts": "^10.29",
         "aedart/athenaeum-support": "^10.29",
         "aedart/athenaeum-utils": "^10.29",
-        "illuminate/config": "^v13.46.0",
-        "illuminate/filesystem": "^v13.46.0"
+        "illuminate/config": "^v13.48.0",
+        "illuminate/filesystem": "^v13.48.0"
     },
     "require-dev": {
         "devium/toml": "^1.1.2",
         "nette/neon": "^3.4.10",
-        "symfony/yaml": "^v8.2.0"
+        "symfony/yaml": "^v8.2.2"
     },
     "autoload": {
         "psr-4": {

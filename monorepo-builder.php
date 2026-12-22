@@ -47,11 +47,11 @@ return static function (MBConfig $config): void {
             'ext-curl' => '*',
             'bamarni/composer-bin-plugin' => '^1.9.1',
             'roave/security-advisories' => 'dev-master',
-            'codeception/codeception' => '^5.3.7',
+            'codeception/codeception' => '^5.4.0',
             "codeception/module-asserts" => "^3.3.0",
-            'orchestra/testbench' => '^v11.3.0',
-            'orchestra/testbench-dusk' => '^v11.5.0',
-            'illuminate/testing' => '^v13.46.0'
+            'orchestra/testbench' => '^v11.4.1',
+            'orchestra/testbench-dusk' => '^v11.7.0',
+            'illuminate/testing' => '^v13.48.0'
         ],
 
         ComposerJsonSection::AUTOLOAD => [
