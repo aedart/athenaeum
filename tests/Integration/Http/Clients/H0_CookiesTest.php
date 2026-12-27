@@ -13,6 +13,7 @@ use Aedart\Tests\TestCases\Http\HttpClientsTestCase;
 use Codeception\Attribute\DataProvider;
 use Codeception\Attribute\Group;
 use DateTime;
+use DateTimeInterface;
 use GuzzleHttp\Psr7\Response;
 use Illuminate\Support\Carbon;
 use PHPUnit\Framework\Attributes\Test;
@@ -228,7 +229,7 @@ class H0_CookiesTest extends HttpClientsTestCase
         $domain = 'acme.org';
         $path = '/somwehere';
         $expiresAt = Carbon::now()->addRealDays(3);
-        $expires = gmdate(DateTime::RFC7231, $expiresAt->getTimestamp());
+        $expires = gmdate(DateTimeInterface::RFC7231, $expiresAt->getTimestamp());
         $maxAge = $this->getFaker()->randomNumber(3, true);
         $secure = true;
         $httpOnly = true;
@@ -279,8 +280,7 @@ class H0_CookiesTest extends HttpClientsTestCase
         $this->assertSame($domain, $cookie->getDomain(), 'Incorrect domain');
         $this->assertSame($path, $cookie->getPath(), 'Incorrect path');
 
-        $expiresAtFromCookie = Carbon::createFromTimestamp($cookie->getExpires());
-        $this->assertTrue($expiresAt->equalTo($expiresAtFromCookie), 'Incorrect expires at');
+        $this->assertSame($expiresAt->getTimestamp(), $cookie->getExpires(), 'Incorrect expires at');
 
         $this->assertSame($maxAge, (int) $cookie->getMaxAge(), 'Incorrect max-age');
         $this->assertSame($secure, $cookie->getSecure(), 'Incorrect secure');
