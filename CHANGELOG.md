@@ -7,13 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased](https://github.com/aedart/athenaeum/compare/10.27.0...HEAD)
 
+## [10.30.0](https://github.com/aedart/athenaeum/compare/10.29.0...10.30.0) - 2026-12-27
+
 ### Changed
 
 * Updated dependencies (_service update_).
 
 ### Fixed
 
-* Datetime comparison fails in `H0_CookiesTest::preservesCookieJar`.
+* Datetime comparison fails in `H0_CookiesTest::preservesCookieJar()`.
 
 ## [10.29.0](https://github.com/aedart/athenaeum/compare/10.28.0...10.29.0) - 2026-12-22
 
