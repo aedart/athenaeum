@@ -49,9 +49,9 @@ return static function (MBConfig $config): void {
             'roave/security-advisories' => 'dev-master',
             'codeception/codeception' => '^5.4.0',
             "codeception/module-asserts" => "^3.3.0",
-            'orchestra/testbench' => '^v11.4.1',
-            'orchestra/testbench-dusk' => '^v11.7.0',
-            'illuminate/testing' => '^v13.48.0'
+            'orchestra/testbench' => '^v11.5.1',
+            'orchestra/testbench-dusk' => '^v11.7.1',
+            'illuminate/testing' => '^v13.49.0'
         ],
 
         ComposerJsonSection::AUTOLOAD => [

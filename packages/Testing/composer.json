@@ -22,10 +22,10 @@
         "codeception/codeception": "^5.4.0",
         "codeception/module-asserts": "^3.3.0",
         "fakerphp/faker": "^v1.24.1",
-        "illuminate/testing": "^v13.48.0",
+        "illuminate/testing": "^v13.49.0",
         "mockery/mockery": "1.6.*",
-        "orchestra/testbench": "^v11.4.1",
-        "orchestra/testbench-dusk": "^v11.7.0"
+        "orchestra/testbench": "^v11.5.1",
+        "orchestra/testbench-dusk": "^v11.7.1"
     },
     "autoload": {
         "psr-4": {

@@ -27,8 +27,8 @@
         "aedart/athenaeum-service": "^10.30",
         "aedart/athenaeum-support": "^10.30",
         "aedart/athenaeum-utils": "^10.30",
-        "illuminate/cache": "^v13.48.0",
-        "illuminate/filesystem": "^v13.48.0",
+        "illuminate/cache": "^v13.49.0",
+        "illuminate/filesystem": "^v13.49.0",
         "psr/log": "^3.0.2",
         "symfony/console": "^v8.2.2",
         "vlucas/phpdotenv": "^5.8.1"
